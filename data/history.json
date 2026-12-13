@@ -500,6 +500,16 @@
       "with_homepage": 3571,
       "search_queries": 32,
       "search_failures": 0
+    },
+    {
+      "generated_at": "2026-12-13T19:21:22.057833Z",
+      "repositories": 5192,
+      "nepal_related": 380,
+      "archived": 0,
+      "with_license": 4336,
+      "with_homepage": 3625,
+      "search_queries": 32,
+      "search_failures": 0
     }
   ]
 }
