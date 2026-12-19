@@ -4,355 +4,355 @@
 <link>https://laxmannepal.com.np/github/</link>
 <description>Recently updated repositories in the curated GitHub Explorer index.</description>
 <language>en</language>
-<lastBuildDate>Fri, 18 Dec 2026 10:44:13 GMT</lastBuildDate>
+<lastBuildDate>Sat, 19 Dec 2026 10:14:35 GMT</lastBuildDate>
 <item>
-<title>aquasecurity/trivy</title>
-<link>https://github.com/aquasecurity/trivy</link>
-<guid isPermaLink="false">aquasecurity/trivy</guid>
-<description>Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more</description>
-<pubDate>Fri, 18 Dec 2026 10:43:31 GMT</pubDate>
+<title>loophalt/loophalt</title>
+<link>https://github.com/loophalt/loophalt</link>
+<guid isPermaLink="false">loophalt/loophalt</guid>
+<description>Loophalt — a lightweight static security scanner that catches hardcoded secrets, SQLi, XSS, command injection, path traversal, weak crypto and more across JS/TS, Python, Go and PHP.</description>
+<pubDate>Sat, 19 Dec 2026 10:13:50 GMT</pubDate>
 </item>
 <item>
-<title>gofiber/fiber</title>
-<link>https://github.com/gofiber/fiber</link>
-<guid isPermaLink="false">gofiber/fiber</guid>
-<description>⚡️ Express inspired web framework written in Go</description>
-<pubDate>Fri, 18 Dec 2026 10:43:10 GMT</pubDate>
+<title>BerriAI/litellm</title>
+<link>https://github.com/BerriAI/litellm</link>
+<guid isPermaLink="false">BerriAI/litellm</guid>
+<description>The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]</description>
+<pubDate>Sat, 19 Dec 2026 10:13:49 GMT</pubDate>
 </item>
 <item>
 <title>gelenmedya/rustyfiles</title>
 <link>https://github.com/gelenmedya/rustyfiles</link>
 <guid isPermaLink="false">gelenmedya/rustyfiles</guid>
 <description>A fast file manager for Windows and macOS that never freezes: tabs, dual panes, archives as folders, Quick Look-style previews. A File Explorer and Finder alternative written in Rust.</description>
-<pubDate>Fri, 18 Dec 2026 10:43:08 GMT</pubDate>
+<pubDate>Sat, 19 Dec 2026 10:13:34 GMT</pubDate>
 </item>
 <item>
-<title>floci-io/floci</title>
-<link>https://github.com/floci-io/floci</link>
-<guid isPermaLink="false">floci-io/floci</guid>
-<description>Light, fluffy, and always free - The AWS Local Emulator alternative</description>
-<pubDate>Fri, 18 Dec 2026 10:42:57 GMT</pubDate>
+<title>codeWithNitish01/OpenUltron</title>
+<link>https://github.com/codeWithNitish01/OpenUltron</link>
+<guid isPermaLink="false">codeWithNitish01/OpenUltron</guid>
+<description>Your own voice AI assistant ("Ultron") for your PC, for $0. It knows your voice and answers only you, not the TV or a stranger. Live neural-orb HUD, offline wake word, free NVIDIA Nemotron/OpenRouter brain, local Ollama fallback. Built on Stanford's OpenJarvis.</description>
+<pubDate>Sat, 19 Dec 2026 10:13:27 GMT</pubDate>
 </item>
 <item>
-<title>HKUDS/nanobot</title>
-<link>https://github.com/HKUDS/nanobot</link>
-<guid isPermaLink="false">HKUDS/nanobot</guid>
-<description>Your lightweight open-source personal agent.</description>
-<pubDate>Fri, 18 Dec 2026 10:42:55 GMT</pubDate>
+<title>dagucloud/dagu</title>
+<link>https://github.com/dagucloud/dagu</link>
+<guid isPermaLink="false">dagucloud/dagu</guid>
+<description>Self-hostable workflow orchestrator for teams whose main work isn't orchestration. Declarative YAML over your scripts, SSH commands, containers, etc; keep workflows separate from business logic. One binary, no database, runs on limited H/W resources. Alternative to Airflow / Cron / Job Scheduler.</description>
+<pubDate>Sat, 19 Dec 2026 10:13:03 GMT</pubDate>
 </item>
 <item>
-<title>axuitomo/CFST-GUI</title>
-<link>https://github.com/axuitomo/CFST-GUI</link>
-<guid isPermaLink="false">axuitomo/CFST-GUI</guid>
-<description>Cloudflare/CDN 优选 IP 图形化测速与 DNS 自动推送工具（支持 Windows / Android / WebUI；macOS / iOS 暂未实测，可能不稳定）</description>
-<pubDate>Fri, 18 Dec 2026 10:42:53 GMT</pubDate>
-</item>
-<item>
-<title>DEEIX-AI/Winc</title>
-<link>https://github.com/DEEIX-AI/Winc</link>
-<guid isPermaLink="false">DEEIX-AI/Winc</guid>
-<description>winc is a desktop editor built with Rust and CPUI, our own UI toolkit. It starts in about a tenth of a second, stays light with large files open, and responds to every keystroke and scroll at once.</description>
-<pubDate>Fri, 18 Dec 2026 10:42:46 GMT</pubDate>
-</item>
-<item>
-<title>ntars/Apex</title>
-<link>https://github.com/ntars/Apex</link>
-<guid isPermaLink="false">ntars/Apex</guid>
-<description>Apex：星玖工作室官网首页。| Apex:The Ntarstudio homepage.</description>
-<pubDate>Fri, 18 Dec 2026 10:42:45 GMT</pubDate>
-</item>
-<item>
-<title>future-agi/omega</title>
-<link>https://github.com/future-agi/omega</link>
-<guid isPermaLink="false">future-agi/omega</guid>
-<description>Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)</description>
-<pubDate>Fri, 18 Dec 2026 10:42:41 GMT</pubDate>
-</item>
-<item>
-<title>morluto/rea</title>
-<link>https://github.com/morluto/rea</link>
-<guid isPermaLink="false">morluto/rea</guid>
-<description>Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools</description>
-<pubDate>Fri, 18 Dec 2026 10:42:40 GMT</pubDate>
-</item>
-<item>
-<title>ieasybooks/waraqa</title>
-<link>https://github.com/ieasybooks/waraqa</link>
-<guid isPermaLink="false">ieasybooks/waraqa</guid>
-<description>Fast, offline Arabic OCR for modern and classical (turath) printed books — 24 MB ONNX on CPU</description>
-<pubDate>Fri, 18 Dec 2026 10:42:37 GMT</pubDate>
+<title>langgenius/dify</title>
+<link>https://github.com/langgenius/dify</link>
+<guid isPermaLink="false">langgenius/dify</guid>
+<description>Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack.</description>
+<pubDate>Sat, 19 Dec 2026 10:13:02 GMT</pubDate>
 </item>
 <item>
 <title>milind-soni/OpenMausBot</title>
 <link>https://github.com/milind-soni/OpenMausBot</link>
 <guid isPermaLink="false">milind-soni/OpenMausBot</guid>
 <description>Open-source Grok Bot alternative with a virtual machine that bots can use</description>
-<pubDate>Fri, 18 Dec 2026 10:42:33 GMT</pubDate>
+<pubDate>Sat, 19 Dec 2026 10:12:56 GMT</pubDate>
 </item>
 <item>
-<title>Koimsurai/Arke</title>
-<link>https://github.com/Koimsurai/Arke</link>
-<guid isPermaLink="false">Koimsurai/Arke</guid>
-<description>A fast, beautiful file explorer for Windows that never makes you wait. Built with Rust and GPUI.</description>
-<pubDate>Fri, 18 Dec 2026 10:42:16 GMT</pubDate>
+<title>streamlit/streamlit</title>
+<link>https://github.com/streamlit/streamlit</link>
+<guid isPermaLink="false">streamlit/streamlit</guid>
+<description>Streamlit — The agent-native framework for data apps and dashboards.</description>
+<pubDate>Sat, 19 Dec 2026 10:12:49 GMT</pubDate>
 </item>
 <item>
-<title>n8n-io/nod</title>
-<link>https://github.com/n8n-io/nod</link>
-<guid isPermaLink="false">n8n-io/nod</guid>
-<description>Open source personal agent with its own computer. It chases invoices, preps your calls and cancels trials on real websites, and asks before it acts. Runs on your machine with the model you choose. By n8n.</description>
-<pubDate>Fri, 18 Dec 2026 10:42:10 GMT</pubDate>
+<title>l0ng-ai/openidea</title>
+<link>https://github.com/l0ng-ai/openidea</link>
+<guid isPermaLink="false">l0ng-ai/openidea</guid>
+<description>The IDE you know, rebuilt in Rust. IntelliJ IDEA–style keymap, tool windows and search-everywhere in a fast native app: editor, code insight, debugger, Git, terminal, database and HTTP clients for 60+ languages.</description>
+<pubDate>Sat, 19 Dec 2026 10:12:47 GMT</pubDate>
 </item>
 <item>
-<title>anomalyco/hex</title>
-<link>https://github.com/anomalyco/hex</link>
-<guid isPermaLink="false">anomalyco/hex</guid>
-<description>Local voice dictation for mac, windows and linux</description>
-<pubDate>Fri, 18 Dec 2026 10:42:05 GMT</pubDate>
+<title>ahmedsalah-analyst/prayer-times</title>
+<link>https://github.com/ahmedsalah-analyst/prayer-times</link>
+<guid isPermaLink="false">ahmedsalah-analyst/prayer-times</guid>
+<description>Arabic prayer times app for Windows PC (PySide6): next prayer countdown, adhan at prayer time, starts with Windows in the tray, works offline. Egypt's 27 governorates.</description>
+<pubDate>Sat, 19 Dec 2026 10:12:47 GMT</pubDate>
 </item>
 <item>
-<title>storytold/pdfcraft</title>
-<link>https://github.com/storytold/pdfcraft</link>
-<guid isPermaLink="false">storytold/pdfcraft</guid>
-<description>PdfCraft: An open-source PDF reader and editor written from scratch in pure Rust</description>
-<pubDate>Fri, 18 Dec 2026 10:41:58 GMT</pubDate>
+<title>nodejs/node</title>
+<link>https://github.com/nodejs/node</link>
+<guid isPermaLink="false">nodejs/node</guid>
+<description>Node.js JavaScript runtime ✨🐢🚀✨</description>
+<pubDate>Sat, 19 Dec 2026 10:12:44 GMT</pubDate>
 </item>
 <item>
-<title>Zen-Labs-Corp/hatamoto</title>
-<link>https://github.com/Zen-Labs-Corp/hatamoto</link>
-<guid isPermaLink="false">Zen-Labs-Corp/hatamoto</guid>
-<description>Hatamoto: a fast, secure, self-hosted CMS in Go, with signed WebAssembly plugins and auto-updates and built in AI analytics</description>
-<pubDate>Fri, 18 Dec 2026 10:41:55 GMT</pubDate>
+<title>huggingface/transformers</title>
+<link>https://github.com/huggingface/transformers</link>
+<guid isPermaLink="false">huggingface/transformers</guid>
+<description>🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, for both inference and training. </description>
+<pubDate>Sat, 19 Dec 2026 10:12:43 GMT</pubDate>
 </item>
 <item>
-<title>xerj-org/xerj</title>
-<link>https://github.com/xerj-org/xerj</link>
-<guid isPermaLink="false">xerj-org/xerj</guid>
-<description>AI search engine and MCP server for bots and agents. One Rust binary indexes code, docs, logs, JSONL/CSV and PDFs for BM25 full-text, vector and hybrid search, code search without grep, agent memory and RAG. Elasticsearch-compatible API; Corpus Hub serves hundreds of reference memory corpora.</description>
-<pubDate>Fri, 18 Dec 2026 10:41:54 GMT</pubDate>
-</item>
-<item>
-<title>rust-lang/rust</title>
-<link>https://github.com/rust-lang/rust</link>
-<guid isPermaLink="false">rust-lang/rust</guid>
-<description>Empowering everyone to build reliable and efficient software.</description>
-<pubDate>Fri, 18 Dec 2026 10:41:51 GMT</pubDate>
-</item>
-<item>
-<title>storytold/designcraft</title>
-<link>https://github.com/storytold/designcraft</link>
-<guid isPermaLink="false">storytold/designcraft</guid>
-<description>DesignCraft: An open-source page and layout design editor written from scratch in pure Rust</description>
-<pubDate>Fri, 18 Dec 2026 10:41:49 GMT</pubDate>
-</item>
-<item>
-<title>dandavison/delta</title>
-<link>https://github.com/dandavison/delta</link>
-<guid isPermaLink="false">dandavison/delta</guid>
-<description>An interface for git, diff, blame, grep/ripgrep, and local code review</description>
-<pubDate>Fri, 18 Dec 2026 10:41:47 GMT</pubDate>
-</item>
-<item>
-<title>zed-industries/gpui</title>
-<link>https://github.com/zed-industries/gpui</link>
-<guid isPermaLink="false">zed-industries/gpui</guid>
-<description>A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀</description>
-<pubDate>Fri, 18 Dec 2026 10:41:39 GMT</pubDate>
-</item>
-<item>
-<title>storytold/effectcraft</title>
-<link>https://github.com/storytold/effectcraft</link>
-<guid isPermaLink="false">storytold/effectcraft</guid>
-<description>EffectCraft: An open-source motion graphics and compositing tool written from scratch in pure Rust</description>
-<pubDate>Fri, 18 Dec 2026 10:41:38 GMT</pubDate>
-</item>
-<item>
-<title>erkamyaman/rust-anything</title>
-<link>https://github.com/erkamyaman/rust-anything</link>
-<guid isPermaLink="false">erkamyaman/rust-anything</guid>
-<description>Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin, PowerShell and Swift.</description>
-<pubDate>Fri, 18 Dec 2026 10:41:36 GMT</pubDate>
-</item>
-<item>
-<title>ccch1mneyyy/dsh-Go</title>
-<link>https://github.com/ccch1mneyyy/dsh-Go</link>
-<guid isPermaLink="false">ccch1mneyyy/dsh-Go</guid>
-<description>dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。</description>
-<pubDate>Fri, 18 Dec 2026 10:41:33 GMT</pubDate>
-</item>
-<item>
-<title>ollama/ollama</title>
-<link>https://github.com/ollama/ollama</link>
-<guid isPermaLink="false">ollama/ollama</guid>
-<description>Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.</description>
-<pubDate>Fri, 18 Dec 2026 10:41:31 GMT</pubDate>
-</item>
-<item>
-<title>aya-rs/aya</title>
-<link>https://github.com/aya-rs/aya</link>
-<guid isPermaLink="false">aya-rs/aya</guid>
-<description>Aya is an eBPF library for the Rust programming language, built with a focus on developer experience and operability.</description>
-<pubDate>Fri, 18 Dec 2026 10:41:22 GMT</pubDate>
-</item>
-<item>
-<title>esaracco/tropoatlas</title>
-<link>https://github.com/esaracco/tropoatlas</link>
-<guid isPermaLink="false">esaracco/tropoatlas</guid>
-<description>Web apps to organize, explore, and locate your media collections (music, movies, books) on shelves via connected IoT LEDs or a built-in virtual simulator.</description>
-<pubDate>Fri, 18 Dec 2026 10:41:22 GMT</pubDate>
-</item>
-<item>
-<title>AliKarami/MikroMCP</title>
-<link>https://github.com/AliKarami/MikroMCP</link>
-<guid isPermaLink="false">AliKarami/MikroMCP</guid>
-<description>Production-grade MCP server for MikroTik RouterOS routers and SwOS switches, with secure AI-native network automation.</description>
-<pubDate>Fri, 18 Dec 2026 10:41:21 GMT</pubDate>
-</item>
-<item>
-<title>go-task/task</title>
-<link>https://github.com/go-task/task</link>
-<guid isPermaLink="false">go-task/task</guid>
-<description>A fast, cross-platform build tool inspired by Make, designed for modern workflows.</description>
-<pubDate>Fri, 18 Dec 2026 10:41:13 GMT</pubDate>
-</item>
-<item>
-<title>openbot-hub/openbot</title>
-<link>https://github.com/openbot-hub/openbot</link>
-<guid isPermaLink="false">openbot-hub/openbot</guid>
-<description>OpenBot — Run a team of AI agents on your computer. Bring Codex, Claude Code, Gemini and Grok together in one local-first desktop workspace.</description>
-<pubDate>Fri, 18 Dec 2026 10:40:59 GMT</pubDate>
-</item>
-<item>
-<title>Ampixa/sanoTTS</title>
-<link>https://github.com/Ampixa/sanoTTS</link>
-<guid isPermaLink="false">Ampixa/sanoTTS</guid>
-<description>sanoTTS (सानो = 'small' in Nepali): 294k–2.27M-parameter neural TTS that runs on a $3 chip, in the browser, or in Python with low-latency streaming.</description>
-<pubDate>Fri, 18 Dec 2026 10:40:52 GMT</pubDate>
-</item>
-<item>
-<title>husnajuman5/husnajuman5.github.io</title>
-<link>https://github.com/husnajuman5/husnajuman5.github.io</link>
-<guid isPermaLink="false">husnajuman5/husnajuman5.github.io</guid>
-<description>My portfolio website</description>
-<pubDate>Fri, 18 Dec 2026 10:40:49 GMT</pubDate>
-</item>
-<item>
-<title>openchamber/openchamber</title>
-<link>https://github.com/openchamber/openchamber</link>
-<guid isPermaLink="false">openchamber/openchamber</guid>
-<description>Open-source workspace for AI coding agents. Work with one agent or coordinate dozens. Choose your models, run on your own machines and pick up where you left off from any device.</description>
-<pubDate>Fri, 18 Dec 2026 10:40:42 GMT</pubDate>
-</item>
-<item>
-<title>AmphionTeam/AmphionLive</title>
-<link>https://github.com/AmphionTeam/AmphionLive</link>
-<guid isPermaLink="false">AmphionTeam/AmphionLive</guid>
-<description>AmphionLive: An open-source full-duplex voice interaction agent. Open models, data, and harness. Research preview for full-duplex voice features in SkyDive.</description>
-<pubDate>Fri, 18 Dec 2026 10:40:41 GMT</pubDate>
-</item>
-<item>
-<title>stablyai/orca</title>
-<link>https://github.com/stablyai/orca</link>
-<guid isPermaLink="false">stablyai/orca</guid>
-<description>Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.</description>
-<pubDate>Fri, 18 Dec 2026 10:40:37 GMT</pubDate>
-</item>
-<item>
-<title>danieldaeschle/rusty-teams</title>
-<link>https://github.com/danieldaeschle/rusty-teams</link>
-<guid isPermaLink="false">danieldaeschle/rusty-teams</guid>
-<description>A fast, native Microsoft Teams chat client.</description>
-<pubDate>Fri, 18 Dec 2026 10:40:36 GMT</pubDate>
+<title>kajisho5/ffmpeg-skill</title>
+<link>https://github.com/kajisho5/ffmpeg-skill</link>
+<guid isPermaLink="false">kajisho5/ffmpeg-skill</guid>
+<description>Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.</description>
+<pubDate>Sat, 19 Dec 2026 10:12:42 GMT</pubDate>
 </item>
 <item>
 <title>heygen-com/hyperframes</title>
 <link>https://github.com/heygen-com/hyperframes</link>
 <guid isPermaLink="false">heygen-com/hyperframes</guid>
 <description>Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.</description>
-<pubDate>Fri, 18 Dec 2026 10:40:34 GMT</pubDate>
+<pubDate>Sat, 19 Dec 2026 10:12:40 GMT</pubDate>
 </item>
 <item>
-<title>qier222/YesPlayMusic</title>
-<link>https://github.com/qier222/YesPlayMusic</link>
-<guid isPermaLink="false">qier222/YesPlayMusic</guid>
-<description>All your music, in one refined player. An open-source desktop music player for macOS, Windows, and Linux — with plugin support.</description>
-<pubDate>Fri, 18 Dec 2026 10:40:34 GMT</pubDate>
+<title>morluto/rea</title>
+<link>https://github.com/morluto/rea</link>
+<guid isPermaLink="false">morluto/rea</guid>
+<description>Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools</description>
+<pubDate>Sat, 19 Dec 2026 10:12:34 GMT</pubDate>
 </item>
 <item>
-<title>kukemc/gandi3</title>
-<link>https://github.com/kukemc/gandi3</link>
-<guid isPermaLink="false">kukemc/gandi3</guid>
-<description>Scratch, turned into a visual 2D game engine: dockable editor, physics, 2D lighting, particles, tilemaps, animation state machines, a debugger, and a CLI for AI coding agents.</description>
-<pubDate>Fri, 18 Dec 2026 10:40:33 GMT</pubDate>
+<title>alexsergivan/kwant</title>
+<link>https://github.com/alexsergivan/kwant</link>
+<guid isPermaLink="false">alexsergivan/kwant</guid>
+<description>Your own team of AI bots in one self-hosted binary: spaces, every account you have, handoffs, approvals and routines. Open-source, self-hosted alternative to Grok Bot, Claude Duet and OpenAI dots. Rust + React.</description>
+<pubDate>Sat, 19 Dec 2026 10:12:30 GMT</pubDate>
 </item>
 <item>
-<title>tiann/iDroid</title>
-<link>https://github.com/tiann/iDroid</link>
-<guid isPermaLink="false">tiann/iDroid</guid>
-<description>Open an app. You're in iOS.</description>
-<pubDate>Fri, 18 Dec 2026 10:40:29 GMT</pubDate>
+<title>anuphunt/nep-type</title>
+<link>https://github.com/anuphunt/nep-type</link>
+<guid isPermaLink="false">anuphunt/nep-type</guid>
+<description>Free, open-source Nepali typing tools. Offline Roman-to-Nepali input, built with native platform interfaces.</description>
+<pubDate>Sat, 19 Dec 2026 10:12:16 GMT</pubDate>
 </item>
 <item>
-<title>BitterSecurity/Decepticon</title>
-<link>https://github.com/BitterSecurity/Decepticon</link>
-<guid isPermaLink="false">BitterSecurity/Decepticon</guid>
-<description>Autonomous Hacking Agent for Red Team</description>
-<pubDate>Fri, 18 Dec 2026 10:40:27 GMT</pubDate>
+<title>react/react</title>
+<link>https://github.com/react/react</link>
+<guid isPermaLink="false">react/react</guid>
+<description>The library for web and native user interfaces.</description>
+<pubDate>Sat, 19 Dec 2026 10:12:05 GMT</pubDate>
 </item>
 <item>
-<title>storytold/photocraft</title>
-<link>https://github.com/storytold/photocraft</link>
-<guid isPermaLink="false">storytold/photocraft</guid>
-<description>PhotoCraft: An open-source photo editor written from scratch in pure Rust</description>
-<pubDate>Fri, 18 Dec 2026 10:40:26 GMT</pubDate>
+<title>OpenTodoApp/OpenTodo</title>
+<link>https://github.com/OpenTodoApp/OpenTodo</link>
+<guid isPermaLink="false">OpenTodoApp/OpenTodo</guid>
+<description>Your tasks, your server. An open-source, local-first task manager you can host yourself. Everything you expect from a commercial task app, without the subscription or the lock-in.</description>
+<pubDate>Sat, 19 Dec 2026 10:12:04 GMT</pubDate>
 </item>
 <item>
-<title>yetone/magpie</title>
-<link>https://github.com/yetone/magpie</link>
-<guid isPermaLink="false">yetone/magpie</guid>
-<description>Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.</description>
-<pubDate>Fri, 18 Dec 2026 10:40:26 GMT</pubDate>
+<title>qybaihe/botark</title>
+<link>https://github.com/qybaihe/botark</link>
+<guid isPermaLink="false">qybaihe/botark</guid>
+<description>All your personal AI agents (Grok Bot, ChatGPT Dot, Meta Muse, Hark &amp; Hermes) in one native macOS &amp; Windows workspace.</description>
+<pubDate>Sat, 19 Dec 2026 10:12:03 GMT</pubDate>
 </item>
 <item>
-<title>Aaryan1524/Visualize</title>
-<link>https://github.com/Aaryan1524/Visualize</link>
-<guid isPermaLink="false">Aaryan1524/Visualize</guid>
-<description>An Agent Skill that turns a one-line request into a step-through visual explanation: a figure checked against a running model, a voice that explains it, and a reader who predicts and practises.</description>
-<pubDate>Fri, 18 Dec 2026 10:40:24 GMT</pubDate>
+<title>LarryWg/freedive</title>
+<link>https://github.com/LarryWg/freedive</link>
+<guid isPermaLink="false">LarryWg/freedive</guid>
+<description>An open-source Skydive alternative for Android.</description>
+<pubDate>Sat, 19 Dec 2026 10:11:50 GMT</pubDate>
 </item>
 <item>
-<title>zheznanohana/nekodrop</title>
-<link>https://github.com/zheznanohana/nekodrop</link>
-<guid isPermaLink="false">zheznanohana/nekodrop</guid>
-<description>用笔记本自带无线网卡在 Windows 上原生收发 AirDrop（Intel、Realtek RTL8852CE、MediaTek MT7902），Wi-Fi 照常上网，无需 USB 网卡、虚拟机或 Mac ｜ AirDrop on Windows with your laptop's built-in Wi-Fi card (Intel, Realtek RTL8852CE, MediaTek MT7902) — no dongle, no VM, no Mac</description>
-<pubDate>Fri, 18 Dec 2026 10:40:22 GMT</pubDate>
+<title>openbot-hub/openbot</title>
+<link>https://github.com/openbot-hub/openbot</link>
+<guid isPermaLink="false">openbot-hub/openbot</guid>
+<description>OpenBot — Run a team of AI agents on your computer. Bring Codex, Claude Code, Gemini and Grok together in one local-first desktop workspace.</description>
+<pubDate>Sat, 19 Dec 2026 10:11:48 GMT</pubDate>
 </item>
 <item>
-<title>wildorigins/wildos</title>
-<link>https://github.com/wildorigins/wildos</link>
-<guid isPermaLink="false">wildorigins/wildos</guid>
-<description>A hardened Linux desktop, rebuilt and optimised, with your Windows apps built in. Free and open source.</description>
-<pubDate>Fri, 18 Dec 2026 10:40:22 GMT</pubDate>
+<title>trycua/cua</title>
+<link>https://github.com/trycua/cua</link>
+<guid isPermaLink="false">trycua/cua</guid>
+<description>Scale computer-use 2.0 with open-source drivers, cross-OS sandboxes, and benchmarks for training, evaluation, and data generation.</description>
+<pubDate>Sat, 19 Dec 2026 10:11:46 GMT</pubDate>
 </item>
 <item>
-<title>rustyardorg/rustyard</title>
-<link>https://github.com/rustyardorg/rustyard</link>
-<guid isPermaLink="false">rustyardorg/rustyard</guid>
-<description>Free, open-source app store and package manager for Rust apps. Find Rust alternatives to programs you use (VS Code → Zed, grep → ripgrep) and install them on Windows, macOS and Linux. Includes an MCP server for AI agents, a REST API and an open registry.</description>
-<pubDate>Fri, 18 Dec 2026 10:40:21 GMT</pubDate>
+<title>fynks/awesome-temporary-root</title>
+<link>https://github.com/fynks/awesome-temporary-root</link>
+<guid isPermaLink="false">fynks/awesome-temporary-root</guid>
+<description>Temporary root on a locked Android bootloader - curated loaders, devices, and modules for DirtyFrag and GhostLock </description>
+<pubDate>Sat, 19 Dec 2026 10:11:46 GMT</pubDate>
 </item>
 <item>
-<title>mutex-solutions/proxcloud</title>
-<link>https://github.com/mutex-solutions/proxcloud</link>
-<guid isPermaLink="false">mutex-solutions/proxcloud</guid>
+<title>Bndrwe/bob</title>
+<link>https://github.com/Bndrwe/bob</link>
+<guid isPermaLink="false">Bndrwe/bob</guid>
 <description>No repository description provided.</description>
-<pubDate>Fri, 18 Dec 2026 10:40:20 GMT</pubDate>
+<pubDate>Sat, 19 Dec 2026 10:11:42 GMT</pubDate>
 </item>
 <item>
-<title>freescout-help-desk/freescout</title>
-<link>https://github.com/freescout-help-desk/freescout</link>
-<guid isPermaLink="false">freescout-help-desk/freescout</guid>
-<description>FreeScout — Free self-hosted help desk &amp; shared mailbox (Zendesk / Help Scout alternative)</description>
-<pubDate>Fri, 18 Dec 2026 10:40:18 GMT</pubDate>
+<title>lymvista/DeskDive</title>
+<link>https://github.com/lymvista/DeskDive</link>
+<guid isPermaLink="false">lymvista/DeskDive</guid>
+<description>Open-source ~17 MB Rust alternative to OpenAI Skydive for Linux, Windows &amp; macOS. &lt;6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.</description>
+<pubDate>Sat, 19 Dec 2026 10:11:41 GMT</pubDate>
+</item>
+<item>
+<title>f/prompts.chat</title>
+<link>https://github.com/f/prompts.chat</link>
+<guid isPermaLink="false">f/prompts.chat</guid>
+<description>f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.</description>
+<pubDate>Sat, 19 Dec 2026 10:11:40 GMT</pubDate>
+</item>
+<item>
+<title>stablyai/orca</title>
+<link>https://github.com/stablyai/orca</link>
+<guid isPermaLink="false">stablyai/orca</guid>
+<description>Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.</description>
+<pubDate>Sat, 19 Dec 2026 10:11:39 GMT</pubDate>
+</item>
+<item>
+<title>cube-js/cube</title>
+<link>https://github.com/cube-js/cube</link>
+<guid isPermaLink="false">cube-js/cube</guid>
+<description>📊 Cube Core is open-source semantic layer for AI, BI and embedded analytics</description>
+<pubDate>Sat, 19 Dec 2026 10:11:39 GMT</pubDate>
+</item>
+<item>
+<title>Clash-Projects/LastWave-Native</title>
+<link>https://github.com/Clash-Projects/LastWave-Native</link>
+<guid isPermaLink="false">Clash-Projects/LastWave-Native</guid>
+<description>Simple Android YouTube Music client with Material UI, Liquid Glass, Bit-Perfect playback, Automix, Lossless addons &amp; advanced audiophile features.</description>
+<pubDate>Sat, 19 Dec 2026 10:11:39 GMT</pubDate>
+</item>
+<item>
+<title>clash-verge-rev/clash-verge-rev</title>
+<link>https://github.com/clash-verge-rev/clash-verge-rev</link>
+<guid isPermaLink="false">clash-verge-rev/clash-verge-rev</guid>
+<description>A modern GUI client based on Tauri, designed to run in Windows, macOS and Linux for tailored proxy experience</description>
+<pubDate>Sat, 19 Dec 2026 10:11:38 GMT</pubDate>
+</item>
+<item>
+<title>glincker/thesvg</title>
+<link>https://github.com/glincker/thesvg</link>
+<guid isPermaLink="false">glincker/thesvg</guid>
+<description>The open SVG brand library: 8,100+ brand logos and cloud icons (AWS, Azure, GCP) as official SVG. Search, copy, ship via npm, CDN, CLI, React, Vue, Svelte, Figma, VS Code, Raycast and MCP. Free, MIT, no gatekeeping.</description>
+<pubDate>Sat, 19 Dec 2026 10:11:37 GMT</pubDate>
+</item>
+<item>
+<title>voideditor/void</title>
+<link>https://github.com/voideditor/void</link>
+<guid isPermaLink="false">voideditor/void</guid>
+<description>No repository description provided.</description>
+<pubDate>Sat, 19 Dec 2026 10:11:36 GMT</pubDate>
+</item>
+<item>
+<title>debpalash/VoiceStudio</title>
+<link>https://github.com/debpalash/VoiceStudio</link>
+<guid isPermaLink="false">debpalash/VoiceStudio</guid>
+<description>VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription &amp; audiobook creation in 646 languages.</description>
+<pubDate>Sat, 19 Dec 2026 10:11:33 GMT</pubDate>
+</item>
+<item>
+<title>projectdiscovery/nuclei</title>
+<link>https://github.com/projectdiscovery/nuclei</link>
+<guid isPermaLink="false">projectdiscovery/nuclei</guid>
+<description>Nuclei is a fast, customizable vulnerability scanner powered by the global security community and built on a simple YAML-based DSL, enabling collaboration to tackle trending vulnerabilities on the internet. It helps you find vulnerabilities in your applications, APIs, networks, DNS, and cloud configurations.</description>
+<pubDate>Sat, 19 Dec 2026 10:11:32 GMT</pubDate>
+</item>
+<item>
+<title>SubtitleEdit/subtitleedit</title>
+<link>https://github.com/SubtitleEdit/subtitleedit</link>
+<guid isPermaLink="false">SubtitleEdit/subtitleedit</guid>
+<description>the subtitle editor :)</description>
+<pubDate>Sat, 19 Dec 2026 10:11:30 GMT</pubDate>
+</item>
+<item>
+<title>Koimsurai/Arke</title>
+<link>https://github.com/Koimsurai/Arke</link>
+<guid isPermaLink="false">Koimsurai/Arke</guid>
+<description>A fast, beautiful file explorer for Windows that never makes you wait. Built with Rust and GPUI.</description>
+<pubDate>Sat, 19 Dec 2026 10:11:28 GMT</pubDate>
+</item>
+<item>
+<title>affaan-m/ECC</title>
+<link>https://github.com/affaan-m/ECC</link>
+<guid isPermaLink="false">affaan-m/ECC</guid>
+<description>The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.</description>
+<pubDate>Sat, 19 Dec 2026 10:11:26 GMT</pubDate>
+</item>
+<item>
+<title>ollama/ollama</title>
+<link>https://github.com/ollama/ollama</link>
+<guid isPermaLink="false">ollama/ollama</guid>
+<description>Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.</description>
+<pubDate>Sat, 19 Dec 2026 10:11:26 GMT</pubDate>
+</item>
+<item>
+<title>commaai/openpilot</title>
+<link>https://github.com/commaai/openpilot</link>
+<guid isPermaLink="false">commaai/openpilot</guid>
+<description>openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.</description>
+<pubDate>Sat, 19 Dec 2026 10:11:22 GMT</pubDate>
+</item>
+<item>
+<title>zed-industries/gpui</title>
+<link>https://github.com/zed-industries/gpui</link>
+<guid isPermaLink="false">zed-industries/gpui</guid>
+<description>A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀</description>
+<pubDate>Sat, 19 Dec 2026 10:11:16 GMT</pubDate>
+</item>
+<item>
+<title>githubnext/projections</title>
+<link>https://github.com/githubnext/projections</link>
+<guid isPermaLink="false">githubnext/projections</guid>
+<description>Review code changes (without reviewing code)</description>
+<pubDate>Sat, 19 Dec 2026 10:11:16 GMT</pubDate>
+</item>
+<item>
+<title>helloyanis/age-verification-bypass</title>
+<link>https://github.com/helloyanis/age-verification-bypass</link>
+<guid isPermaLink="false">helloyanis/age-verification-bypass</guid>
+<description>Extension to bypass age verification on some websites</description>
+<pubDate>Sat, 19 Dec 2026 10:11:15 GMT</pubDate>
+</item>
+<item>
+<title>Significant-Gravitas/AutoGPT</title>
+<link>https://github.com/Significant-Gravitas/AutoGPT</link>
+<guid isPermaLink="false">Significant-Gravitas/AutoGPT</guid>
+<description>AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access.</description>
+<pubDate>Sat, 19 Dec 2026 10:11:14 GMT</pubDate>
+</item>
+<item>
+<title>py-pdf/pypdf</title>
+<link>https://github.com/py-pdf/pypdf</link>
+<guid isPermaLink="false">py-pdf/pypdf</guid>
+<description>A pure-python PDF library capable of splitting, merging, cropping, and transforming the pages of PDF files</description>
+<pubDate>Sat, 19 Dec 2026 10:11:14 GMT</pubDate>
+</item>
+<item>
+<title>pipelab-org/pipelock</title>
+<link>https://github.com/pipelab-org/pipelock</link>
+<guid isPermaLink="false">pipelab-org/pipelock</guid>
+<description>Open-source AI agent firewall for MCP security and agent egress. Scans mediated HTTP, MCP, A2A, and WebSocket traffic for exfiltration, SSRF, and prompt injection, and emits mediator-signed action receipts: verifiable audit evidence from outside the agent.</description>
+<pubDate>Sat, 19 Dec 2026 10:11:08 GMT</pubDate>
+</item>
+<item>
+<title>erkamyaman/rustify</title>
+<link>https://github.com/erkamyaman/rustify</link>
+<guid isPermaLink="false">erkamyaman/rustify</guid>
+<description>Pick a repo. Bring your own AI. Port a function, CLI or HTTP server to Rust on your Mac and check it against the original with Rust Anything.</description>
+<pubDate>Sat, 19 Dec 2026 10:11:08 GMT</pubDate>
+</item>
+<item>
+<title>langbot-app/LangBot</title>
+<link>https://github.com/langbot-app/LangBot</link>
+<guid isPermaLink="false">langbot-app/LangBot</guid>
+<description>AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica</description>
+<pubDate>Sat, 19 Dec 2026 10:11:05 GMT</pubDate>
+</item>
+<item>
+<title>jackwener/Kaze</title>
+<link>https://github.com/jackwener/Kaze</link>
+<guid isPermaLink="false">jackwener/Kaze</guid>
+<description>A calm, quick browser for macOS, with an agent that works in your tabs.</description>
+<pubDate>Sat, 19 Dec 2026 10:11:05 GMT</pubDate>
+</item>
+<item>
+<title>komi-store/komi-store</title>
+<link>https://github.com/komi-store/komi-store</link>
+<guid isPermaLink="false">komi-store/komi-store</guid>
+<description>🩵 A free, open-source app store for developers' releases on GitHub, Codeberg &amp; Forgejo — browse, discover, and install apps with one click. Formerly GitHub Store.</description>
+<pubDate>Sat, 19 Dec 2026 10:11:03 GMT</pubDate>
 </item>
 </channel></rss>
