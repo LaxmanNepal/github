@@ -4,355 +4,355 @@
 <link>https://laxmannepal.com.np/github/</link>
 <description>Recently updated repositories in the curated GitHub Explorer index.</description>
 <language>en</language>
-<lastBuildDate>Sun, 27 Dec 2026 11:20:51 GMT</lastBuildDate>
+<lastBuildDate>Mon, 28 Dec 2026 13:32:50 GMT</lastBuildDate>
 <item>
-<title>BaaRai/ARTEX</title>
-<link>https://github.com/BaaRai/ARTEX</link>
-<guid isPermaLink="false">BaaRai/ARTEX</guid>
-<description>ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.</description>
-<pubDate>Sun, 27 Dec 2026 11:20:19 GMT</pubDate>
+<title>EbookFoundation/free-programming-books</title>
+<link>https://github.com/EbookFoundation/free-programming-books</link>
+<guid isPermaLink="false">EbookFoundation/free-programming-books</guid>
+<description>:books: Freely available programming books</description>
+<pubDate>Mon, 28 Dec 2026 13:32:19 GMT</pubDate>
 </item>
 <item>
-<title>poyrazavsever/copy-any-ui</title>
-<link>https://github.com/poyrazavsever/copy-any-ui</link>
-<guid isPermaLink="false">poyrazavsever/copy-any-ui</guid>
-<description>Copy any design into your app: 301 website blocks and 90 themes, for shadcn/ui, Tailwind, daisyUI, MUI, Mantine, Bootstrap and more. One command, written in Rust.</description>
-<pubDate>Sun, 27 Dec 2026 11:20:01 GMT</pubDate>
+<title>Infisical/infisical</title>
+<link>https://github.com/Infisical/infisical</link>
+<guid isPermaLink="false">Infisical/infisical</guid>
+<description>Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.</description>
+<pubDate>Mon, 28 Dec 2026 13:32:07 GMT</pubDate>
 </item>
 <item>
-<title>cilium/cilium</title>
-<link>https://github.com/cilium/cilium</link>
-<guid isPermaLink="false">cilium/cilium</guid>
-<description>eBPF-based Networking, Security, and Observability</description>
-<pubDate>Sun, 27 Dec 2026 11:20:00 GMT</pubDate>
+<title>Hverma60/panic-nova</title>
+<link>https://github.com/Hverma60/panic-nova</link>
+<guid isPermaLink="false">Hverma60/panic-nova</guid>
+<description>Panic Nova; native code editor for the Windows desktop; syntax highlighting, project search, and split-pane editing. Mac and iOS developers.</description>
+<pubDate>Mon, 28 Dec 2026 13:32:04 GMT</pubDate>
 </item>
 <item>
-<title>zoicware/RemoveWindowsAI</title>
-<link>https://github.com/zoicware/RemoveWindowsAI</link>
-<guid isPermaLink="false">zoicware/RemoveWindowsAI</guid>
-<description>Force Remove Copilot, Recall and More in Windows 11</description>
-<pubDate>Sun, 27 Dec 2026 11:19:51 GMT</pubDate>
+<title>l0ng-ai/openidea</title>
+<link>https://github.com/l0ng-ai/openidea</link>
+<guid isPermaLink="false">l0ng-ai/openidea</guid>
+<description>Open-source IDE with a workspace for running coding agents in parallel. Code intelligence, debugger, Git, database and HTTP clients for 60+ languages. Built in Rust for macOS, Windows and Linux.</description>
+<pubDate>Mon, 28 Dec 2026 13:32:03 GMT</pubDate>
 </item>
 <item>
-<title>daugf2527/maiyulao-cad</title>
-<link>https://github.com/daugf2527/maiyulao-cad</link>
-<guid isPermaLink="false">daugf2527/maiyulao-cad</guid>
-<description>Maiyulao CAD（卖鱼佬看图王）: AI画CAD图·DeepSeek画CAD·不装AutoCAD/天正看DWG·焊点图·一句话生成户型图·DWG批量转PDF·自动算量·AI审图查假尺寸 | Let any AI read, draw &amp; measure DWG/DXF, text to CAD, DWG MCP, quantity takeoff. Free, local, Mac/Win/Linux/Android | QQ群450053762</description>
-<pubDate>Sun, 27 Dec 2026 11:19:51 GMT</pubDate>
+<title>ruvnet/RuView</title>
+<link>https://github.com/ruvnet/RuView</link>
+<guid isPermaLink="false">ruvnet/RuView</guid>
+<description>π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.</description>
+<pubDate>Mon, 28 Dec 2026 13:31:54 GMT</pubDate>
 </item>
 <item>
-<title>milind-soni/OpenMausBot</title>
-<link>https://github.com/milind-soni/OpenMausBot</link>
-<guid isPermaLink="false">milind-soni/OpenMausBot</guid>
-<description>Open-source Grok Bot alternative with a virtual machine that bots can use</description>
-<pubDate>Sun, 27 Dec 2026 11:19:50 GMT</pubDate>
+<title>GetBusbar/busbar</title>
+<link>https://github.com/GetBusbar/busbar</link>
+<guid isPermaLink="false">GetBusbar/busbar</guid>
+<description>The self-hosted execution boundary for AI systems. Govern models (6 native LLM protocols, 36 pairs), MCP tools, A2A agents, and realtime streams in one fast Rust binary.</description>
+<pubDate>Mon, 28 Dec 2026 13:31:54 GMT</pubDate>
 </item>
 <item>
-<title>Ray-lea/Argus</title>
-<link>https://github.com/Ray-lea/Argus</link>
-<guid isPermaLink="false">Ray-lea/Argus</guid>
-<description>现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.</description>
-<pubDate>Sun, 27 Dec 2026 11:19:43 GMT</pubDate>
+<title>Trendorin/yami</title>
+<link>https://github.com/Trendorin/yami</link>
+<guid isPermaLink="false">Trendorin/yami</guid>
+<description>A pixel-art desktop shell for Wayland, drawn in whole pixels: niri, Hyprland, sway and more.</description>
+<pubDate>Mon, 28 Dec 2026 13:31:50 GMT</pubDate>
 </item>
 <item>
-<title>kimdre/doco-cd</title>
-<link>https://github.com/kimdre/doco-cd</link>
-<guid isPermaLink="false">kimdre/doco-cd</guid>
-<description>Docker Compose Continuous Deployment</description>
-<pubDate>Sun, 27 Dec 2026 11:19:39 GMT</pubDate>
+<title>SenmuuuuW/dsh-Grind</title>
+<link>https://github.com/SenmuuuuW/dsh-Grind</link>
+<guid isPermaLink="false">SenmuuuuW/dsh-Grind</guid>
+<description>DSH-Grind：DeepSeek Harness 的白板导师。没懂的地方圈住就能问，听完换你讲一遍。</description>
+<pubDate>Mon, 28 Dec 2026 13:31:50 GMT</pubDate>
 </item>
 <item>
-<title>morluto/rea</title>
-<link>https://github.com/morluto/rea</link>
-<guid isPermaLink="false">morluto/rea</guid>
-<description>Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools</description>
-<pubDate>Sun, 27 Dec 2026 11:19:33 GMT</pubDate>
+<title>hongfaqiu/rokbot</title>
+<link>https://github.com/hongfaqiu/rokbot</link>
+<guid isPermaLink="false">hongfaqiu/rokbot</guid>
+<description>Open-source self-hosted multi-bot AI workspace across 6 native platforms (macOS, Win, Linux, iOS, Android, Web): proactive bot calls, dual-brain non-blocking chat, talk+draw teach-by-demo, smart widgets &amp; Live Island, mobile Coding Workbench, MCP bridge, background CUA, 99% KV cache, Canvas pins, Point &amp; Ask &amp; boxd cloud PCs.</description>
+<pubDate>Mon, 28 Dec 2026 13:31:49 GMT</pubDate>
 </item>
 <item>
-<title>elliothux/open-compute</title>
-<link>https://github.com/elliothux/open-compute</link>
-<guid isPermaLink="false">elliothux/open-compute</guid>
-<description>Self-hosted Cloudflare Workers-compatible platform with Workers、KV、D1、R2、DO、Queues、Workflows、Cron、Cache、Images、Vectorize、AI Search、Artifacts、Static Assets、Service Bindings、Dynamic Workers、LogTail、Gateway in one Rust binary.</description>
-<pubDate>Sun, 27 Dec 2026 11:19:26 GMT</pubDate>
+<title>openhackai/OpenHack</title>
+<link>https://github.com/openhackai/OpenHack</link>
+<guid isPermaLink="false">openhackai/OpenHack</guid>
+<description>The #1 Open Source Pentest Harness</description>
+<pubDate>Mon, 28 Dec 2026 13:31:42 GMT</pubDate>
 </item>
 <item>
-<title>louislam/uptime-kuma</title>
-<link>https://github.com/louislam/uptime-kuma</link>
-<guid isPermaLink="false">louislam/uptime-kuma</guid>
-<description>A fancy self-hosted monitoring tool</description>
-<pubDate>Sun, 27 Dec 2026 11:19:19 GMT</pubDate>
+<title>tensorflow/tensorflow</title>
+<link>https://github.com/tensorflow/tensorflow</link>
+<guid isPermaLink="false">tensorflow/tensorflow</guid>
+<description>An Open Source Machine Learning Framework for Everyone</description>
+<pubDate>Mon, 28 Dec 2026 13:31:41 GMT</pubDate>
 </item>
 <item>
-<title>martian56/redcell</title>
-<link>https://github.com/martian56/redcell</link>
-<guid isPermaLink="false">martian56/redcell</guid>
-<description>AI red-team platform. Autonomous LLM agents run a penetration test end to end inside a Kali container and write the report. LangGraph plan/act engine, provider-agnostic models via LiteLLM, PDF/JSON/SARIF output. FastAPI + React.</description>
-<pubDate>Sun, 27 Dec 2026 11:19:16 GMT</pubDate>
+<title>d1vyom/BreakLab</title>
+<link>https://github.com/d1vyom/BreakLab</link>
+<guid isPermaLink="false">d1vyom/BreakLab</guid>
+<description>Practice debugging interactive mini apps in your browser. Reproduce bugs, write regression tests, fix JavaScript and review patches.</description>
+<pubDate>Mon, 28 Dec 2026 13:31:40 GMT</pubDate>
 </item>
 <item>
-<title>Taiizor/Sucrose</title>
-<link>https://github.com/Taiizor/Sucrose</link>
-<guid isPermaLink="false">Taiizor/Sucrose</guid>
-<description>Sucrose is a versatile wallpaper engine that brings life to your desktop with a wide range of interactive wallpapers.</description>
-<pubDate>Sun, 27 Dec 2026 11:19:05 GMT</pubDate>
+<title>heygen-com/hyperframes</title>
+<link>https://github.com/heygen-com/hyperframes</link>
+<guid isPermaLink="false">heygen-com/hyperframes</guid>
+<description>Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames Studio app. Write HTML, render MP4. By HeyGen.</description>
+<pubDate>Mon, 28 Dec 2026 13:31:35 GMT</pubDate>
 </item>
 <item>
-<title>Tommasoaiello13/Budlio</title>
-<link>https://github.com/Tommasoaiello13/Budlio</link>
-<guid isPermaLink="false">Tommasoaiello13/Budlio</guid>
-<description>AirPods controls for Android: listening modes, battery, presses and equalizer. No ads, no account, no internet permission.</description>
-<pubDate>Sun, 27 Dec 2026 11:18:57 GMT</pubDate>
+<title>foundry-rs/foundry</title>
+<link>https://github.com/foundry-rs/foundry</link>
+<guid isPermaLink="false">foundry-rs/foundry</guid>
+<description>Foundry is a blazing fast, portable and modular toolkit for Ethereum application development written in Rust.</description>
+<pubDate>Mon, 28 Dec 2026 13:31:31 GMT</pubDate>
 </item>
 <item>
-<title>wailsapp/wails</title>
-<link>https://github.com/wailsapp/wails</link>
-<guid isPermaLink="false">wailsapp/wails</guid>
-<description>Create beautiful applications using Go</description>
-<pubDate>Sun, 27 Dec 2026 11:18:52 GMT</pubDate>
+<title>BazaarPlusPlus/BazaarPlusPlus</title>
+<link>https://github.com/BazaarPlusPlus/BazaarPlusPlus</link>
+<guid isPermaLink="false">BazaarPlusPlus/BazaarPlusPlus</guid>
+<description>A BepInEx mod for The Bazaar.</description>
+<pubDate>Mon, 28 Dec 2026 13:31:28 GMT</pubDate>
 </item>
 <item>
-<title>gaozhangmin/boxplayer</title>
-<link>https://github.com/gaozhangmin/boxplayer</link>
-<guid isPermaLink="false">gaozhangmin/boxplayer</guid>
-<description>BoxPlayer - 聚合网盘管理+影视聚合 支持 Windows Linux iOS macOS tvOS Android</description>
-<pubDate>Sun, 27 Dec 2026 11:18:49 GMT</pubDate>
+<title>wazuh/wazuh</title>
+<link>https://github.com/wazuh/wazuh</link>
+<guid isPermaLink="false">wazuh/wazuh</guid>
+<description>Wazuh - The Open Source Security Platform. Unified XDR and SIEM protection for endpoints and cloud workloads.</description>
+<pubDate>Mon, 28 Dec 2026 13:31:26 GMT</pubDate>
 </item>
 <item>
-<title>grapedjuice/aeri-mobile</title>
-<link>https://github.com/grapedjuice/aeri-mobile</link>
-<guid isPermaLink="false">grapedjuice/aeri-mobile</guid>
-<description>Native YouTube Music app for Android, built in Kotlin and Jetpack Compose. Word-by-word lyrics, downloads, equalizer, casting, and pairing with Aeri on your computer. In alpha.</description>
-<pubDate>Sun, 27 Dec 2026 11:18:48 GMT</pubDate>
+<title>lymvista/DeskDive</title>
+<link>https://github.com/lymvista/DeskDive</link>
+<guid isPermaLink="false">lymvista/DeskDive</guid>
+<description>Native Rust alternative to OpenAI Skydive (&lt;= 25 MiB) for Linux, macOS &amp; Windows. &lt;6 ms capture, MCP for coding agents, instant takeover, any model.</description>
+<pubDate>Mon, 28 Dec 2026 13:31:20 GMT</pubDate>
 </item>
 <item>
-<title>plainhub/plain-app</title>
-<link>https://github.com/plainhub/plain-app</link>
-<guid isPermaLink="false">plainhub/plain-app</guid>
-<description>🔥 PlainApp is an open-source app that lets you securely manage your phone from a web browser. Access files, media, contacts, SMS, calls, and more through a simple, easy-to-use interface on your desktop.</description>
-<pubDate>Sun, 27 Dec 2026 11:18:46 GMT</pubDate>
+<title>psandis/restaurant-booking</title>
+<link>https://github.com/psandis/restaurant-booking</link>
+<guid isPermaLink="false">psandis/restaurant-booking</guid>
+<description>Restaurant table booking app with multi-step reservation flow, experience selection, and availability lookup. Next.js 16, React 19, TypeScript, Tailwind CSS 4.</description>
+<pubDate>Mon, 28 Dec 2026 13:31:19 GMT</pubDate>
 </item>
 <item>
-<title>rahulmahasetha/rato-rath-jatra</title>
-<link>https://github.com/rahulmahasetha/rato-rath-jatra</link>
-<guid isPermaLink="false">rahulmahasetha/rato-rath-jatra</guid>
-<description>Solo entry for the Festival-Based Game Development Challenge: an original pendulum-balance and rhythm browser game celebrating Nepal's Rato Machhindranath Jatra.</description>
-<pubDate>Sun, 27 Dec 2026 11:18:46 GMT</pubDate>
+<title>superplanehq/superplane</title>
+<link>https://github.com/superplanehq/superplane</link>
+<guid isPermaLink="false">superplanehq/superplane</guid>
+<description>Open source workflow engine for building your software factory.</description>
+<pubDate>Mon, 28 Dec 2026 13:31:14 GMT</pubDate>
 </item>
 <item>
-<title>ccch1mneyyy/dsh-Go</title>
-<link>https://github.com/ccch1mneyyy/dsh-Go</link>
-<guid isPermaLink="false">ccch1mneyyy/dsh-Go</guid>
-<description>dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。</description>
-<pubDate>Sun, 27 Dec 2026 11:18:42 GMT</pubDate>
-</item>
-<item>
-<title>vinta/awesome-python</title>
-<link>https://github.com/vinta/awesome-python</link>
-<guid isPermaLink="false">vinta/awesome-python</guid>
-<description>The definitive list that answers "I want to do X in Python, which tool should I use?"</description>
-<pubDate>Sun, 27 Dec 2026 11:18:40 GMT</pubDate>
-</item>
-<item>
-<title>tt-a1i/archify</title>
-<link>https://github.com/tt-a1i/archify</link>
-<guid isPermaLink="false">tt-a1i/archify</guid>
-<description>Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.</description>
-<pubDate>Sun, 27 Dec 2026 11:18:24 GMT</pubDate>
-</item>
-<item>
-<title>zeromicro/go-zero</title>
-<link>https://github.com/zeromicro/go-zero</link>
-<guid isPermaLink="false">zeromicro/go-zero</guid>
-<description>A cloud-native Go microservices framework with cli tool for productivity.</description>
-<pubDate>Sun, 27 Dec 2026 11:18:22 GMT</pubDate>
-</item>
-<item>
-<title>pbakaus/impeccable</title>
-<link>https://github.com/pbakaus/impeccable</link>
-<guid isPermaLink="false">pbakaus/impeccable</guid>
-<description>The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.</description>
-<pubDate>Sun, 27 Dec 2026 11:18:18 GMT</pubDate>
-</item>
-<item>
-<title>StrongeGurke/GStream</title>
-<link>https://github.com/StrongeGurke/GStream</link>
-<guid isPermaLink="false">StrongeGurke/GStream</guid>
-<description>Fast, native Jellyfin client for Windows, written in Rust. GPU decoding with libmpv, true-black interface.</description>
-<pubDate>Sun, 27 Dec 2026 11:18:16 GMT</pubDate>
-</item>
-<item>
-<title>firecrawl/firecrawl</title>
-<link>https://github.com/firecrawl/firecrawl</link>
-<guid isPermaLink="false">firecrawl/firecrawl</guid>
-<description>Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.</description>
-<pubDate>Sun, 27 Dec 2026 11:18:11 GMT</pubDate>
+<title>codeWithNitish01/OpenUltron</title>
+<link>https://github.com/codeWithNitish01/OpenUltron</link>
+<guid isPermaLink="false">codeWithNitish01/OpenUltron</guid>
+<description>Your own voice AI assistant for Windows and Android, for $0. Talk to it, or let Pilot use your PC or phone for you. Asks before anything risky. Free AI keys or fully offline. Open source, built on Stanford's OpenJarvis.</description>
+<pubDate>Mon, 28 Dec 2026 13:31:14 GMT</pubDate>
 </item>
 <item>
 <title>opendatalab/MinerU</title>
 <link>https://github.com/opendatalab/MinerU</link>
 <guid isPermaLink="false">opendatalab/MinerU</guid>
 <description>Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.</description>
-<pubDate>Sun, 27 Dec 2026 11:18:08 GMT</pubDate>
+<pubDate>Mon, 28 Dec 2026 13:31:06 GMT</pubDate>
 </item>
 <item>
-<title>storytold/photocraft</title>
-<link>https://github.com/storytold/photocraft</link>
-<guid isPermaLink="false">storytold/photocraft</guid>
-<description>PhotoCraft: An open-source photo editor written from scratch in pure Rust</description>
-<pubDate>Sun, 27 Dec 2026 11:18:04 GMT</pubDate>
+<title>t8y2/dbx</title>
+<link>https://github.com/t8y2/dbx</link>
+<guid isPermaLink="false">t8y2/dbx</guid>
+<description>lightweight cross-platform database client for 100+ databases, including MySQL, PostgreSQL, SQLite, Redis, MongoDB, DuckDB, SQL Server, and Dameng. Built-in AI, MCP Server, CLI, desktop and Docker. | 轻量级跨平台数据库管理工具，支持 MySQL、PostgreSQL、SQLite、Redis、MongoDB、达梦等 100+ 数据库，提供桌面端、Docker、CLI、内置 AI 助手和 MCP。</description>
+<pubDate>Mon, 28 Dec 2026 13:31:03 GMT</pubDate>
 </item>
 <item>
-<title>freenet/freenet-core</title>
-<link>https://github.com/freenet/freenet-core</link>
-<guid isPermaLink="false">freenet/freenet-core</guid>
-<description>Declare your digital independence</description>
-<pubDate>Sun, 27 Dec 2026 11:18:04 GMT</pubDate>
+<title>greenowlpatch63/epic-games-unreal-engine-5-5</title>
+<link>https://github.com/greenowlpatch63/epic-games-unreal-engine-5-5</link>
+<guid isPermaLink="false">greenowlpatch63/epic-games-unreal-engine-5-5</guid>
+<description>Epic Games Unreal Engine 5 is a real-time 3D creation engine that lets developers build games, virtual production scenes, and interactive experiences.</description>
+<pubDate>Mon, 28 Dec 2026 13:30:59 GMT</pubDate>
 </item>
 <item>
-<title>anomalyco/blood</title>
-<link>https://github.com/anomalyco/blood</link>
-<guid isPermaLink="false">anomalyco/blood</guid>
-<description>A stupidly fast language for building anything.</description>
-<pubDate>Sun, 27 Dec 2026 11:18:03 GMT</pubDate>
+<title>Jonathansite/softube-parallels</title>
+<link>https://github.com/Jonathansite/softube-parallels</link>
+<guid isPermaLink="false">Jonathansite/softube-parallels</guid>
+<description>Generates parallel dual-source textures from two audio inputs with independent filtering and modulation in the Windows plugin Softube Parallels.</description>
+<pubDate>Mon, 28 Dec 2026 13:30:57 GMT</pubDate>
 </item>
 <item>
-<title>QwenLM/qwen-code</title>
-<link>https://github.com/QwenLM/qwen-code</link>
-<guid isPermaLink="false">QwenLM/qwen-code</guid>
-<description>Open-source AI coding agent for terminal, IDE, desktop, browser &amp; chat — MCP, subagents, skills, multi-model (OpenAI/Anthropic/Gemini/Qwen) &amp; SDK.</description>
-<pubDate>Sun, 27 Dec 2026 11:18:00 GMT</pubDate>
+<title>DEEIX-AI/Winc</title>
+<link>https://github.com/DEEIX-AI/Winc</link>
+<guid isPermaLink="false">DEEIX-AI/Winc</guid>
+<description>winc is a desktop editor built with Rust and CPUI, our own UI toolkit. It starts in about a tenth of a second, stays light with large files open, and responds to every keystroke and scroll at once.</description>
+<pubDate>Mon, 28 Dec 2026 13:30:51 GMT</pubDate>
 </item>
 <item>
-<title>ericcdietrich/shader-garden</title>
-<link>https://github.com/ericcdietrich/shader-garden</link>
-<guid isPermaLink="false">ericcdietrich/shader-garden</guid>
-<description>Evolved GPU kernels, live in your browser — FunSearch-grown shaders on WebGPU/WebGL2 with an in-browser editor, sandboxed admission, and an embeddable &lt;shader-seed&gt; element</description>
-<pubDate>Sun, 27 Dec 2026 11:18:00 GMT</pubDate>
+<title>OpenTodoApp/OpenTodo</title>
+<link>https://github.com/OpenTodoApp/OpenTodo</link>
+<guid isPermaLink="false">OpenTodoApp/OpenTodo</guid>
+<description>Your tasks, your server. An open-source, local-first task manager you can host yourself. Everything you expect from a commercial task app, without the subscription or the lock-in.</description>
+<pubDate>Mon, 28 Dec 2026 13:30:48 GMT</pubDate>
 </item>
 <item>
-<title>oceanbase/powercontext</title>
-<link>https://github.com/oceanbase/powercontext</link>
-<guid isPermaLink="false">oceanbase/powercontext</guid>
-<description>A powerful context manager for AI agents and harnesses, Saving tokens(25% ~ 90%), Multi-agent collaboration, Self-improvement, Security(Traceable, Fine-grained access control, Governed).</description>
-<pubDate>Sun, 27 Dec 2026 11:17:58 GMT</pubDate>
+<title>ralphnaidu02/ik-multimedia-sampletank-4</title>
+<link>https://github.com/ralphnaidu02/ik-multimedia-sampletank-4</link>
+<guid isPermaLink="false">ralphnaidu02/ik-multimedia-sampletank-4</guid>
+<description>IK Multimedia Sampletank 4 is a sample-based virtual instrument workstation for Windows. Includes 8GB sample library, 16-part multitimbral playback and onboard effects like reverb and EQ.</description>
+<pubDate>Mon, 28 Dec 2026 13:30:44 GMT</pubDate>
 </item>
 <item>
-<title>farion1231/cc-switch</title>
-<link>https://github.com/farion1231/cc-switch</link>
-<guid isPermaLink="false">farion1231/cc-switch</guid>
-<description>A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode,DeepSeek Harness and more. Only official website: ccswitch.io</description>
-<pubDate>Sun, 27 Dec 2026 11:17:57 GMT</pubDate>
+<title>Gaurav-Gosain/tuios</title>
+<link>https://github.com/Gaurav-Gosain/tuios</link>
+<guid isPermaLink="false">Gaurav-Gosain/tuios</guid>
+<description>A terminal window manager that knows what your agents are doing. Tiling panes, workspaces, sessions that survive restarts, and one Inbox for every coding agent. Official only at tuios.dev and this repo. tuios has no X/Twitter account.</description>
+<pubDate>Mon, 28 Dec 2026 13:30:43 GMT</pubDate>
 </item>
 <item>
-<title>jxxghp/MoviePilot-App</title>
-<link>https://github.com/jxxghp/MoviePilot-App</link>
-<guid isPermaLink="false">jxxghp/MoviePilot-App</guid>
-<description>MoviePilot Apple · Android · HarmonyOS NEXT 全原生客户端</description>
-<pubDate>Sun, 27 Dec 2026 11:17:57 GMT</pubDate>
+<title>useLexora/Lexora</title>
+<link>https://github.com/useLexora/Lexora</link>
+<guid isPermaLink="false">useLexora/Lexora</guid>
+<description>A self-evolved, sovereign desktop AI agent built for real-world action — beyond model wrappers and coding copilots. / 真实实践中自我演化的独立桌面 AI Agent。</description>
+<pubDate>Mon, 28 Dec 2026 13:30:42 GMT</pubDate>
 </item>
 <item>
-<title>gelenmedya/rustyfiles</title>
-<link>https://github.com/gelenmedya/rustyfiles</link>
-<guid isPermaLink="false">gelenmedya/rustyfiles</guid>
-<description>A fast file manager for Windows and macOS that never freezes: tabs, dual panes, archives as folders, Quick Look-style previews. A File Explorer and Finder alternative written in Rust.</description>
-<pubDate>Sun, 27 Dec 2026 11:17:56 GMT</pubDate>
+<title>jimenezlaura9/softube-tube-tech-cl-1b-mk-ii</title>
+<link>https://github.com/jimenezlaura9/softube-tube-tech-cl-1b-mk-ii</link>
+<guid isPermaLink="false">jimenezlaura9/softube-tube-tech-cl-1b-mk-ii</guid>
+<description>For mixing engineers, Softube Tube-Tech CL 1B Mk II is the Windows plugin that emulates the classic optical compressor for vocals and bus processing.</description>
+<pubDate>Mon, 28 Dec 2026 13:30:41 GMT</pubDate>
 </item>
 <item>
-<title>dense-analysis/ale</title>
-<link>https://github.com/dense-analysis/ale</link>
-<guid isPermaLink="false">dense-analysis/ale</guid>
-<description>Check syntax in Vim/Neovim asynchronously and fix files, with Language Server Protocol (LSP) support</description>
-<pubDate>Sun, 27 Dec 2026 11:17:56 GMT</pubDate>
+<title>emoreno171/soundtoys-little-filterfreak</title>
+<link>https://github.com/emoreno171/soundtoys-little-filterfreak</link>
+<guid isPermaLink="false">emoreno171/soundtoys-little-filterfreak</guid>
+<description>For audio engineers and sound designers, Soundtoys Little Filterfreak is the resonant filter plugin that shapes tone and sweeps frequency bands.</description>
+<pubDate>Mon, 28 Dec 2026 13:30:41 GMT</pubDate>
 </item>
 <item>
-<title>pyinfra-dev/pyinfra</title>
-<link>https://github.com/pyinfra-dev/pyinfra</link>
-<guid isPermaLink="false">pyinfra-dev/pyinfra</guid>
-<description>🔧 pyinfra turns Python code into shell commands and runs them on your servers. Execute ad-hoc commands and write declarative operations. Target SSH servers, local machine and Docker containers. Fast and scales from one server to thousands.</description>
-<pubDate>Sun, 27 Dec 2026 11:17:56 GMT</pubDate>
+<title>remotion-dev/remotion</title>
+<link>https://github.com/remotion-dev/remotion</link>
+<guid isPermaLink="false">remotion-dev/remotion</guid>
+<description>🎥      Make videos programmatically with React</description>
+<pubDate>Mon, 28 Dec 2026 13:30:40 GMT</pubDate>
 </item>
 <item>
-<title>appwrite/appwrite</title>
-<link>https://github.com/appwrite/appwrite</link>
-<guid isPermaLink="false">appwrite/appwrite</guid>
-<description>The open-source cloud for agents &amp; devs. Including Auth, Databases, Storage, Functions, Messaging, Hosting, Realtime, WAF and more</description>
-<pubDate>Sun, 27 Dec 2026 11:17:49 GMT</pubDate>
+<title>yamadashy/repomix</title>
+<link>https://github.com/yamadashy/repomix</link>
+<guid isPermaLink="false">yamadashy/repomix</guid>
+<description>📦 Repomix is a powerful tool that packs your entire repository into a single, AI-friendly file. Perfect for when you need to feed your codebase to Large Language Models (LLMs) or other AI tools like Claude, ChatGPT, DeepSeek, Perplexity, Gemini, Gemma, Llama, Grok, and more.</description>
+<pubDate>Mon, 28 Dec 2026 13:30:40 GMT</pubDate>
 </item>
 <item>
-<title>yetone/magpie</title>
-<link>https://github.com/yetone/magpie</link>
-<guid isPermaLink="false">yetone/magpie</guid>
-<description>Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.</description>
-<pubDate>Sun, 27 Dec 2026 11:17:48 GMT</pubDate>
+<title>huseyindemir430/soundtoys-little-phasemistress</title>
+<link>https://github.com/huseyindemir430/soundtoys-little-phasemistress</link>
+<guid isPermaLink="false">huseyindemir430/soundtoys-little-phasemistress</guid>
+<description>Soundtoys Little Phasemistress is an analog-modeled phase modulation plugin for Windows. Supports stereo phasing, envelope-controlled modulation, and tempo-synced LFO rates.</description>
+<pubDate>Mon, 28 Dec 2026 13:30:40 GMT</pubDate>
 </item>
 <item>
-<title>Paraxdev/FundaCAD</title>
-<link>https://github.com/Paraxdev/FundaCAD</link>
-<guid isPermaLink="false">Paraxdev/FundaCAD</guid>
-<description>Free, open source parametric CAD for 3D printing. Sketch, constrain, model and export STEP, STL or 3MF. Windows, macOS and Linux.</description>
-<pubDate>Sun, 27 Dec 2026 11:17:45 GMT</pubDate>
+<title>loud-star-commit3/softube-marshall-silver-jubilee-2555</title>
+<link>https://github.com/loud-star-commit3/softube-marshall-silver-jubilee-2555</link>
+<guid isPermaLink="false">loud-star-commit3/softube-marshall-silver-jubilee-2555</guid>
+<description>For guitarists recording at home, Softube Marshall Silver Jubilee 2555 is the Windows plugin that emulates the 2555 amp's overdrive and EQ.</description>
+<pubDate>Mon, 28 Dec 2026 13:30:40 GMT</pubDate>
 </item>
 <item>
-<title>FELIXDAD/betterAfterEffects</title>
-<link>https://github.com/FELIXDAD/betterAfterEffects</link>
-<guid isPermaLink="false">FELIXDAD/betterAfterEffects</guid>
-<description>No repository description provided.</description>
-<pubDate>Sun, 27 Dec 2026 11:17:45 GMT</pubDate>
+<title>deeponline18/softube-drawmer-1973</title>
+<link>https://github.com/deeponline18/softube-drawmer-1973</link>
+<guid isPermaLink="false">deeponline18/softube-drawmer-1973</guid>
+<description>Softube Drawmer 1973 is a three-band compressor plugin that controls dynamics across low, mid, and high frequencies on a single mix.</description>
+<pubDate>Mon, 28 Dec 2026 13:30:40 GMT</pubDate>
 </item>
 <item>
-<title>wj5666619/steam-profile-toolkit</title>
-<link>https://github.com/wj5666619/steam-profile-toolkit</link>
-<guid isPermaLink="false">wj5666619/steam-profile-toolkit</guid>
-<description>Steam 个人主页美化工具箱：背景切割、GIF 压缩与转换、五等分展柜、AI 抠图、批量获取背景与一键上传；PySide6 + Pillow + ffmpeg，Windows 桌面端，MIT。</description>
-<pubDate>Sun, 27 Dec 2026 11:17:44 GMT</pubDate>
+<title>GreyDesign1992/valhalla-plate</title>
+<link>https://github.com/GreyDesign1992/valhalla-plate</link>
+<guid isPermaLink="false">GreyDesign1992/valhalla-plate</guid>
+<description>For strength coaches programming barbell cycles, Valhalla Plate is the Windows app that builds periodized lift plans and logs every set against those targets.</description>
+<pubDate>Mon, 28 Dec 2026 13:30:40 GMT</pubDate>
 </item>
 <item>
-<title>coollabsio/coolify</title>
-<link>https://github.com/coollabsio/coolify</link>
-<guid isPermaLink="false">coollabsio/coolify</guid>
-<description>An open-source, self-hostable PaaS alternative to Vercel, Heroku &amp; Netlify that lets you easily deploy static sites, databases, full-stack applications and 360+ one-click services on your own servers.</description>
-<pubDate>Sun, 27 Dec 2026 11:17:42 GMT</pubDate>
+<title>aminaferreira/nemetschek-allplan-2026</title>
+<link>https://github.com/aminaferreira/nemetschek-allplan-2026</link>
+<guid isPermaLink="false">aminaferreira/nemetschek-allplan-2026</guid>
+<description>Nemetschek Allplan 2026 is BIM design software that lets architects model buildings and produce coordinated drawings for construction.</description>
+<pubDate>Mon, 28 Dec 2026 13:30:40 GMT</pubDate>
 </item>
 <item>
-<title>afterlight-engineering/open-maker</title>
-<link>https://github.com/afterlight-engineering/open-maker</link>
-<guid isPermaLink="false">afterlight-engineering/open-maker</guid>
-<description>If you can describe it, you can make it. Open Maker is free, open source AI text-to-CAD for 3D printing, on your own Mac or Windows PC, with Claude Code, Codex or Cursor. An alternative to Claude's 3D Builds, by Afterlight Engineering.</description>
-<pubDate>Sun, 27 Dec 2026 11:17:41 GMT</pubDate>
+<title>qingjian-team/qingjian</title>
+<link>https://github.com/qingjian-team/qingjian</link>
+<guid isPermaLink="false">qingjian-team/qingjian</guid>
+<description>青简 Qingjian：开源、跨平台的智能输入法。整句、纠错与学习都在你的设备上完成，支持拼音、双拼与五笔。</description>
+<pubDate>Mon, 28 Dec 2026 13:30:39 GMT</pubDate>
 </item>
 <item>
-<title>qq1060656096/drugox</title>
-<link>https://github.com/qq1060656096/drugox</link>
-<guid isPermaLink="false">qq1060656096/drugox</guid>
-<description>A framework and scaffolding tool for modular Go backend services: pick the database, cache, queue and per-tenant databases when generating a project.</description>
-<pubDate>Sun, 27 Dec 2026 11:17:37 GMT</pubDate>
+<title>lansaputra/soundtoys-little-microshift</title>
+<link>https://github.com/lansaputra/soundtoys-little-microshift</link>
+<guid isPermaLink="false">lansaputra/soundtoys-little-microshift</guid>
+<description>Soundtoys Little Microshift delivers the company's pitch-shifting effect for Windows producers, with three voices and stereo width control for thickening vocal and instrument tracks.</description>
+<pubDate>Mon, 28 Dec 2026 13:30:39 GMT</pubDate>
 </item>
 <item>
-<title>NetProxy-Project/NetProxy</title>
-<link>https://github.com/NetProxy-Project/NetProxy</link>
-<guid isPermaLink="false">NetProxy-Project/NetProxy</guid>
-<description>基于 sing-box 的跨平台透明代理工具，支持 Android、Windows 和 Linux，提供统一的图形化管理界面与 Web 面板。  A cross-platform transparent proxy tool powered by sing-box, supporting Android, Windows, and Linux with a unified GUI and web dashboard.</description>
-<pubDate>Sun, 27 Dec 2026 11:17:32 GMT</pubDate>
+<title>catherine-chowdhury/soundtoys-effect-rack</title>
+<link>https://github.com/catherine-chowdhury/soundtoys-effect-rack</link>
+<guid isPermaLink="false">catherine-chowdhury/soundtoys-effect-rack</guid>
+<description>Chains multiple audio effects into a single rack for mixing and mastering in Soundtoys Effect Rack.</description>
+<pubDate>Mon, 28 Dec 2026 13:30:39 GMT</pubDate>
 </item>
 <item>
-<title>elm1nst3r/GHOST-osint-crm</title>
-<link>https://github.com/elm1nst3r/GHOST-osint-crm</link>
-<guid isPermaLink="false">elm1nst3r/GHOST-osint-crm</guid>
-<description>GHOST - Global Human Operations &amp; Surveillance Tracking:  Open-source investigation management platform for tracking people, connections, and intelligence data. Because Excel spreadsheets are for accountants, not investigators. Non-commercial license.</description>
-<pubDate>Sun, 27 Dec 2026 11:17:31 GMT</pubDate>
+<title>Hancamila2593/soundtoys-decapitator</title>
+<link>https://github.com/Hancamila2593/soundtoys-decapitator</link>
+<guid isPermaLink="false">Hancamila2593/soundtoys-decapitator</guid>
+<description>Soundtoys Decapitator brings the company's analog saturation modeler to Windows mixers, with a drive control and tone shaping for adding grit to drums, vocals, and full mixes.</description>
+<pubDate>Mon, 28 Dec 2026 13:30:39 GMT</pubDate>
 </item>
 <item>
-<title>eosphoros-ai/DB-GPT</title>
-<link>https://github.com/eosphoros-ai/DB-GPT</link>
-<guid isPermaLink="false">eosphoros-ai/DB-GPT</guid>
-<description>Open-Source Product for Controlled Data Agents</description>
-<pubDate>Sun, 27 Dec 2026 11:17:30 GMT</pubDate>
+<title>elizabeth-io1997/softube-guitar-amp-room</title>
+<link>https://github.com/elizabeth-io1997/softube-guitar-amp-room</link>
+<guid isPermaLink="false">elizabeth-io1997/softube-guitar-amp-room</guid>
+<description>Softube Guitar Amp Room is a guitar amp and cabinet simulator that models classic amps and speaker setups for recording and mixing in a DAW.</description>
+<pubDate>Mon, 28 Dec 2026 13:30:39 GMT</pubDate>
 </item>
 <item>
-<title>Misakago/langcore-live2d-studio</title>
-<link>https://github.com/Misakago/langcore-live2d-studio</link>
-<guid isPermaLink="false">Misakago/langcore-live2d-studio</guid>
-<description>LangCore Live2D Studio · 语核酱公益站 · 开源 WebGL2 动画与本地面捕工作台</description>
-<pubDate>Sun, 27 Dec 2026 11:17:29 GMT</pubDate>
+<title>Gunes91/raycast-ai</title>
+<link>https://github.com/Gunes91/raycast-ai</link>
+<guid isPermaLink="false">Gunes91/raycast-ai</guid>
+<description>Launches AI commands, chat and extensions from the keyboard with Raycast AI.</description>
+<pubDate>Mon, 28 Dec 2026 13:30:39 GMT</pubDate>
+</item>
+<item>
+<title>OldQuietRiver6673/soundtoys-echoboy-jr</title>
+<link>https://github.com/OldQuietRiver6673/soundtoys-echoboy-jr</link>
+<guid isPermaLink="false">OldQuietRiver6673/soundtoys-echoboy-jr</guid>
+<description>Soundtoys Echoboy Jr is a delay plugin that models vintage echo hardware to add repeat effects to vocals and instruments.</description>
+<pubDate>Mon, 28 Dec 2026 13:30:39 GMT</pubDate>
+</item>
+<item>
+<title>Agkusuma/softube-abbey-road-studio-three</title>
+<link>https://github.com/Agkusuma/softube-abbey-road-studio-three</link>
+<guid isPermaLink="false">Agkusuma/softube-abbey-road-studio-three</guid>
+<description>Models the acoustics of Abbey Road's Studio Three rooms and monitors mixes in the Windows plugin Softube Abbey Road Studio Three.</description>
+<pubDate>Mon, 28 Dec 2026 13:30:38 GMT</pubDate>
+</item>
+<item>
+<title>pixeldev52/redis-vector</title>
+<link>https://github.com/pixeldev52/redis-vector</link>
+<guid isPermaLink="false">pixeldev52/redis-vector</guid>
+<description>Indexes and queries vector embeddings alongside JSON and hash data directly in Redis Vector.</description>
+<pubDate>Mon, 28 Dec 2026 13:30:38 GMT</pubDate>
+</item>
+<item>
+<title>evwalker3/soundtoys-devil-loc</title>
+<link>https://github.com/evwalker3/soundtoys-devil-loc</link>
+<guid isPermaLink="false">evwalker3/soundtoys-devil-loc</guid>
+<description>Saturates and distorts drum buses with a two-stage compressor and gain boost in the Windows audio plugin Devil Loc.</description>
+<pubDate>Mon, 28 Dec 2026 13:30:38 GMT</pubDate>
+</item>
+<item>
+<title>agno-agi/agno</title>
+<link>https://github.com/agno-agi/agno</link>
+<guid isPermaLink="false">agno-agi/agno</guid>
+<description>The proactive agent platform</description>
+<pubDate>Mon, 28 Dec 2026 13:30:37 GMT</pubDate>
+</item>
+<item>
+<title>craftkernelsouth/hopper-disassembler</title>
+<link>https://github.com/craftkernelsouth/hopper-disassembler</link>
+<guid isPermaLink="false">craftkernelsouth/hopper-disassembler</guid>
+<description>Hopper Disassembler is a reverse engineering tool that analyzes compiled binaries and produces readable assembly code for debugging and security research.</description>
+<pubDate>Mon, 28 Dec 2026 13:30:36 GMT</pubDate>
 </item>
 </channel></rss>
