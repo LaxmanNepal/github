@@ -4,355 +4,355 @@
 <link>https://laxmannepal.com.np/github/</link>
 <description>Recently updated repositories in the curated GitHub Explorer index.</description>
 <language>en</language>
-<lastBuildDate>Fri, 01 Jan 2027 13:02:53 GMT</lastBuildDate>
+<lastBuildDate>Sat, 02 Jan 2027 11:41:29 GMT</lastBuildDate>
 <item>
-<title>Daminoup88/WattSeal</title>
-<link>https://github.com/Daminoup88/WattSeal</link>
-<guid isPermaLink="false">Daminoup88/WattSeal</guid>
-<description>Real-time PC power consumption monitor - see watts per app &amp; per component, track your carbon footprint &amp; electricity cost.</description>
-<pubDate>Fri, 01 Jan 2027 13:02:05 GMT</pubDate>
+<title>BaaRai/ARTEX</title>
+<link>https://github.com/BaaRai/ARTEX</link>
+<guid isPermaLink="false">BaaRai/ARTEX</guid>
+<description>Self-hosted autonomous penetration testing platform with replayable proof bundles, deterministic Go verifiers, and isolated sandboxes.</description>
+<pubDate>Sat, 02 Jan 2027 11:40:39 GMT</pubDate>
 </item>
 <item>
-<title>brunnojob/cifuse</title>
-<link>https://github.com/brunnojob/cifuse</link>
-<guid isPermaLink="false">brunnojob/cifuse</guid>
-<description>Turn noisy CI logs into grouped failures, exact evidence and investigation steps. Offline CLI, reusable GitHub Action and bilingual browser workbench. No API keys.</description>
-<pubDate>Fri, 01 Jan 2027 13:02:03 GMT</pubDate>
+<title>boa-dev/boa</title>
+<link>https://github.com/boa-dev/boa</link>
+<guid isPermaLink="false">boa-dev/boa</guid>
+<description>Boa is an embeddable Javascript engine written in Rust.</description>
+<pubDate>Sat, 02 Jan 2027 11:40:33 GMT</pubDate>
 </item>
 <item>
-<title>brunnojob/stackatlas</title>
-<link>https://github.com/brunnojob/stackatlas</link>
-<guid isPermaLink="false">brunnojob/stackatlas</guid>
-<description>Local-first developer control plane &amp; context-switching cockpit. Pick up any project where you left off via the Execution Queue, see its next step, and map every domain, database, service &amp; recurring cost — run npx stackatlas with zero login and zero API tokens.</description>
-<pubDate>Fri, 01 Jan 2027 13:01:58 GMT</pubDate>
+<title>avelino/awesome-go</title>
+<link>https://github.com/avelino/awesome-go</link>
+<guid isPermaLink="false">avelino/awesome-go</guid>
+<description>A curated list of awesome Go frameworks, libraries and software</description>
+<pubDate>Sat, 02 Jan 2027 11:40:30 GMT</pubDate>
 </item>
 <item>
-<title>LakhiThakur/smartbill-nepal</title>
-<link>https://github.com/LakhiThakur/smartbill-nepal</link>
-<guid isPermaLink="false">LakhiThakur/smartbill-nepal</guid>
-<description>SmartBill Nepal is an affordable and easy-to-use billing platform designed for businesses across Nepal. Create professional invoices, calculate VAT automatically, apply discounts, manage products and customers, and track daily sales.  Features include automatic 13% VAT calculation, percentage and fixed discounts, invoice and others</description>
-<pubDate>Fri, 01 Jan 2027 13:01:58 GMT</pubDate>
+<title>Warzone2100/warzone2100</title>
+<link>https://github.com/Warzone2100/warzone2100</link>
+<guid isPermaLink="false">Warzone2100/warzone2100</guid>
+<description>Command the forces of The Project in a battle to rebuild the world after mankind has been nearly destroyed by nuclear missiles. A 100% free and open source real-time strategy game for Windows, macOS, Linux, BSD+</description>
+<pubDate>Sat, 02 Jan 2027 11:40:26 GMT</pubDate>
 </item>
 <item>
-<title>AmaLS367/AmaFloat</title>
-<link>https://github.com/AmaLS367/AmaFloat</link>
-<guid isPermaLink="false">AmaLS367/AmaFloat</guid>
-<description>Lossless BF16 weight compression and CUDA inference for LLMs in Rust. Bit-exact weights, ~33% less weight memory, and faster decoding.</description>
-<pubDate>Fri, 01 Jan 2027 13:01:55 GMT</pubDate>
+<title>Comfy-Org/ComfyUI</title>
+<link>https://github.com/Comfy-Org/ComfyUI</link>
+<guid isPermaLink="false">Comfy-Org/ComfyUI</guid>
+<description>The most powerful and modular diffusion model GUI, api and backend with a graph/nodes interface. The fastest local inference engine in the world.</description>
+<pubDate>Sat, 02 Jan 2027 11:40:14 GMT</pubDate>
 </item>
 <item>
-<title>gelenmedya/rustyfiles</title>
-<link>https://github.com/gelenmedya/rustyfiles</link>
-<guid isPermaLink="false">gelenmedya/rustyfiles</guid>
-<description>A fast file manager for Windows and macOS that never freezes: tabs, dual panes, archives as folders, Quick Look-style previews. A File Explorer and Finder alternative written in Rust.</description>
-<pubDate>Fri, 01 Jan 2027 13:01:50 GMT</pubDate>
+<title>can1357/oh-my-pi</title>
+<link>https://github.com/can1357/oh-my-pi</link>
+<guid isPermaLink="false">can1357/oh-my-pi</guid>
+<description>⌥ Coding agent with the IDE wired in. Built by Stencil Labs.</description>
+<pubDate>Sat, 02 Jan 2027 11:40:13 GMT</pubDate>
 </item>
 <item>
-<title>SenmuuuuW/dsh-Grind</title>
-<link>https://github.com/SenmuuuuW/dsh-Grind</link>
-<guid isPermaLink="false">SenmuuuuW/dsh-Grind</guid>
-<description>DSH-Grind：DeepSeek Harness 的白板导师。没懂的地方圈住就能问，听完换你讲一遍。</description>
-<pubDate>Fri, 01 Jan 2027 13:01:46 GMT</pubDate>
-</item>
-<item>
-<title>heygen-com/hyperframes</title>
-<link>https://github.com/heygen-com/hyperframes</link>
-<guid isPermaLink="false">heygen-com/hyperframes</guid>
-<description>Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames Studio app. Write HTML, render MP4. By HeyGen.</description>
-<pubDate>Fri, 01 Jan 2027 13:01:44 GMT</pubDate>
-</item>
-<item>
-<title>DavidHDev/react-bits</title>
-<link>https://github.com/DavidHDev/react-bits</link>
-<guid isPermaLink="false">DavidHDev/react-bits</guid>
-<description>The largest open-source library of animated, interactive, and customizable React &amp; Next.js components for building standout web products and experiences. Built for humans and AI agents.</description>
-<pubDate>Fri, 01 Jan 2027 13:01:43 GMT</pubDate>
+<title>crmne/zapfast</title>
+<link>https://github.com/crmne/zapfast</link>
+<guid isPermaLink="false">crmne/zapfast</guid>
+<description>ZapFast: a fast, native WhatsApp client in Rust and egui</description>
+<pubDate>Sat, 02 Jan 2027 11:40:11 GMT</pubDate>
 </item>
 <item>
 <title>future-agi/omega</title>
 <link>https://github.com/future-agi/omega</link>
 <guid isPermaLink="false">future-agi/omega</guid>
 <description>Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)</description>
-<pubDate>Fri, 01 Jan 2027 13:01:39 GMT</pubDate>
+<pubDate>Sat, 02 Jan 2027 11:40:08 GMT</pubDate>
 </item>
 <item>
-<title>soxoj/maigret</title>
-<link>https://github.com/soxoj/maigret</link>
-<guid isPermaLink="false">soxoj/maigret</guid>
-<description>🕵️‍♂️ Collect a dossier on a person by username from 30K websites</description>
-<pubDate>Fri, 01 Jan 2027 13:01:37 GMT</pubDate>
+<title>DokaDev/datarig</title>
+<link>https://github.com/DokaDev/datarig</link>
+<guid isPermaLink="false">DokaDev/datarig</guid>
+<description>A terminal database client and SQL editor (TUI): browse, query, edit and monitor your databases. Keyboard-first, light, fast and safe by default.</description>
+<pubDate>Sat, 02 Jan 2027 11:40:06 GMT</pubDate>
 </item>
 <item>
-<title>lambdaclass/stabileo</title>
-<link>https://github.com/lambdaclass/stabileo</link>
-<guid isPermaLink="false">lambdaclass/stabileo</guid>
-<description>Free, open-source structural analysis and design in the browser: a Rust/WebAssembly finite element engine for 2D and 3D frames, plates and shells, with explained results and published benchmarks reproduced.</description>
-<pubDate>Fri, 01 Jan 2027 13:01:25 GMT</pubDate>
+<title>kajisho5/ffmpeg-skill</title>
+<link>https://github.com/kajisho5/ffmpeg-skill</link>
+<guid isPermaLink="false">kajisho5/ffmpeg-skill</guid>
+<description>Video editing for AI agents: say what should change, one call makes it with FFmpeg on your machine and checks the file. Captions, vertical, pauses out, loudness. For Claude Code, Cursor and Codex. No cloud, no API keys.</description>
+<pubDate>Sat, 02 Jan 2027 11:40:01 GMT</pubDate>
 </item>
 <item>
-<title>BaaRai/ARTEX</title>
-<link>https://github.com/BaaRai/ARTEX</link>
-<guid isPermaLink="false">BaaRai/ARTEX</guid>
-<description>ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.</description>
-<pubDate>Fri, 01 Jan 2027 13:01:19 GMT</pubDate>
+<title>JJGS9527/clip-master-9527-open</title>
+<link>https://github.com/JJGS9527/clip-master-9527-open</link>
+<guid isPermaLink="false">JJGS9527/clip-master-9527-open</guid>
+<description>剪辑高手9527 开源版 · 免费 Windows 多轨视频剪辑器。36 组、657 种剪辑风格，659 条样片。支持逐词字幕、TTS、调色、人像、手绘动画和 3D 合成。ClipMaster9527 Open is a portable Windows video editor with a Codex plugin and a built-in MCP server. Edit the timeline with Codex, Doubao, WorkBuddy or Claude Code. See the Wiki for step-by-step guides.</description>
+<pubDate>Sat, 02 Jan 2027 11:39:56 GMT</pubDate>
 </item>
 <item>
-<title>immich-app/immich</title>
-<link>https://github.com/immich-app/immich</link>
-<guid isPermaLink="false">immich-app/immich</guid>
-<description>High performance self-hosted photo and video management solution.</description>
-<pubDate>Fri, 01 Jan 2027 13:01:17 GMT</pubDate>
+<title>DeadInternetStudios/wet-pixels</title>
+<link>https://github.com/DeadInternetStudios/wet-pixels</link>
+<guid isPermaLink="false">DeadInternetStudios/wet-pixels</guid>
+<description>Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather in Godot.</description>
+<pubDate>Sat, 02 Jan 2027 11:39:53 GMT</pubDate>
 </item>
 <item>
-<title>serhii-londar/open-source-mac-os-apps</title>
-<link>https://github.com/serhii-londar/open-source-mac-os-apps</link>
-<guid isPermaLink="false">serhii-londar/open-source-mac-os-apps</guid>
-<description>🚀 Awesome list of open source applications for macOS. https://serhii-londar.github.io/open-source-mac-os-apps https://t.me/s/opensourcemacosapps</description>
-<pubDate>Fri, 01 Jan 2027 13:01:10 GMT</pubDate>
+<title>PatrickWiloak/cloud-zero-to-hero</title>
+<link>https://github.com/PatrickWiloak/cloud-zero-to-hero</link>
+<guid isPermaLink="false">PatrickWiloak/cloud-zero-to-hero</guid>
+<description>Cloud from zero to hero: AWS, Azure, GCP, Kubernetes, DevOps. 79 certs across 18 providers, 39 plain-English concepts, 9 hands-on builds, cross-cloud service comparisons.</description>
+<pubDate>Sat, 02 Jan 2027 11:39:53 GMT</pubDate>
 </item>
 <item>
-<title>erkamyaman/blood-native</title>
-<link>https://github.com/erkamyaman/blood-native</link>
-<guid isPermaLink="false">erkamyaman/blood-native</guid>
-<description>Build native iOS and Android apps in Blood with Expo. Up to 13× faster than React Native.</description>
-<pubDate>Fri, 01 Jan 2027 13:00:56 GMT</pubDate>
-</item>
-<item>
-<title>zheznanohana/nekodrop</title>
-<link>https://github.com/zheznanohana/nekodrop</link>
-<guid isPermaLink="false">zheznanohana/nekodrop</guid>
-<description>One radio, two worlds, never offline — native AirDrop on Windows over the Wi-Fi card already inside your laptop. ｜ 一块网卡，两个世界，永不掉线 — 用笔记本自带无线网卡在 Windows 上原生收发 AirDrop，Wi-Fi 照常上网，无需外接网卡、虚拟机或 Mac。</description>
-<pubDate>Fri, 01 Jan 2027 13:00:53 GMT</pubDate>
-</item>
-<item>
-<title>openrattleorg/rattle</title>
-<link>https://github.com/openrattleorg/rattle</link>
-<guid isPermaLink="false">openrattleorg/rattle</guid>
-<description>Open Rattle: the most actively maintained fork of Rattle, a Rust-like language for AI coding whose programs carry machine-checked proofs. Open to contributions from humans and AI agents. Not affiliated with Anthropic.</description>
-<pubDate>Fri, 01 Jan 2027 13:00:47 GMT</pubDate>
-</item>
-<item>
-<title>organicmaps/organicmaps</title>
-<link>https://github.com/organicmaps/organicmaps</link>
-<guid isPermaLink="false">organicmaps/organicmaps</guid>
-<description>🍃 Organic Maps is a free Android &amp; iOS offline maps app for more than 12M travelers, tourists, hikers, and cyclists. It uses crowd-sourced OpenStreetMap data and is developed with love by the community. No ads, no tracking, no data collection, no crapware. Please donate to support the development!</description>
-<pubDate>Fri, 01 Jan 2027 13:00:46 GMT</pubDate>
-</item>
-<item>
-<title>anefzaoui/misterdownloadmanager</title>
-<link>https://github.com/anefzaoui/misterdownloadmanager</link>
-<guid isPermaLink="false">anefzaoui/misterdownloadmanager</guid>
-<description>misterdownloadmanager: The ultimate open-source, clean-room download manager written from scratch in pure Rust for Windows, Mac, and Linux</description>
-<pubDate>Fri, 01 Jan 2027 13:00:45 GMT</pubDate>
-</item>
-<item>
-<title>searxng/searxng</title>
-<link>https://github.com/searxng/searxng</link>
-<guid isPermaLink="false">searxng/searxng</guid>
-<description>SearXNG is a free internet metasearch engine which aggregates results from various search services and databases. Users are neither tracked nor profiled.</description>
-<pubDate>Fri, 01 Jan 2027 13:00:44 GMT</pubDate>
-</item>
-<item>
-<title>yungSNAT/reformed-agent</title>
-<link>https://github.com/yungSNAT/reformed-agent</link>
-<guid isPermaLink="false">yungSNAT/reformed-agent</guid>
-<description>Reformed Agent: a Rust port of Hermes Agent that runs without Python or Node.js.</description>
-<pubDate>Fri, 01 Jan 2027 13:00:43 GMT</pubDate>
-</item>
-<item>
-<title>ccch1mneyyy/dsh-Go</title>
-<link>https://github.com/ccch1mneyyy/dsh-Go</link>
-<guid isPermaLink="false">ccch1mneyyy/dsh-Go</guid>
-<description>dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。</description>
-<pubDate>Fri, 01 Jan 2027 13:00:41 GMT</pubDate>
-</item>
-<item>
-<title>biolend83/tubehaus</title>
-<link>https://github.com/biolend83/tubehaus</link>
-<guid isPermaLink="false">biolend83/tubehaus</guid>
-<description>A private YouTube client. Try it now at tube.haus, or self-host it (one docker compose); native apps for Android, Windows, macOS, Linux and iPad/iPhone. No Google account, no tracking. Not affiliated with YouTube or Google.</description>
-<pubDate>Fri, 01 Jan 2027 13:00:38 GMT</pubDate>
-</item>
-<item>
-<title>storytold/lightcraft</title>
-<link>https://github.com/storytold/lightcraft</link>
-<guid isPermaLink="false">storytold/lightcraft</guid>
-<description>LightCraft: An open-source non-destructive photo editor written from scratch in pure Rust</description>
-<pubDate>Fri, 01 Jan 2027 13:00:36 GMT</pubDate>
-</item>
-<item>
-<title>elie222/rakazo</title>
-<link>https://github.com/elie222/rakazo</link>
-<guid isPermaLink="false">elie222/rakazo</guid>
-<description>Open-source Grok Bot alternative. Choose your own model and sandbox.</description>
-<pubDate>Fri, 01 Jan 2027 13:00:32 GMT</pubDate>
-</item>
-<item>
-<title>rust-lang/rust</title>
-<link>https://github.com/rust-lang/rust</link>
-<guid isPermaLink="false">rust-lang/rust</guid>
-<description>Empowering everyone to build reliable and efficient software.</description>
-<pubDate>Fri, 01 Jan 2027 13:00:25 GMT</pubDate>
-</item>
-<item>
-<title>boxd-sh/virtax</title>
-<link>https://github.com/boxd-sh/virtax</link>
-<guid isPermaLink="false">boxd-sh/virtax</guid>
-<description>Fast microVMs with orchestration, storage and networking under one API.</description>
-<pubDate>Fri, 01 Jan 2027 13:00:20 GMT</pubDate>
-</item>
-<item>
-<title>dkhamsing/open-source-ios-apps</title>
-<link>https://github.com/dkhamsing/open-source-ios-apps</link>
-<guid isPermaLink="false">dkhamsing/open-source-ios-apps</guid>
-<description>:iphone: Collaborative List of Open-Source iOS Apps</description>
-<pubDate>Fri, 01 Jan 2027 13:00:16 GMT</pubDate>
-</item>
-<item>
-<title>SaboteurEmbody/free-fire-aimbot-panel</title>
-<link>https://github.com/SaboteurEmbody/free-fire-aimbot-panel</link>
-<guid isPermaLink="false">SaboteurEmbody/free-fire-aimbot-panel</guid>
-<description>Free Fire Aimbot Panel 2026 — Free Fire aimbot panel with auto headshot, sensitivity control and no root requirement for Android devices. Page updated 01 January 2027.</description>
-<pubDate>Fri, 01 Jan 2027 13:00:13 GMT</pubDate>
-</item>
-<item>
-<title>pulsepixellink/pubg-mobile-esp-tool</title>
-<link>https://github.com/pulsepixellink/pubg-mobile-esp-tool</link>
-<guid isPermaLink="false">pulsepixellink/pubg-mobile-esp-tool</guid>
-<description>PUBG Mobile ESP Tool — PUBG Mobile ESP tool that draws enemies, loot and vehicles through walls with live distance and health tags. Page updated 01 January 2027.</description>
-<pubDate>Fri, 01 Jan 2027 13:00:07 GMT</pubDate>
-</item>
-<item>
-<title>flectar/mail</title>
-<link>https://github.com/flectar/mail</link>
-<guid isPermaLink="false">flectar/mail</guid>
-<description>Built from the ground up for speed. Flectar Mail delivers native performance, instant startup, and about 20 MB of private memory at idle.</description>
-<pubDate>Fri, 01 Jan 2027 13:00:01 GMT</pubDate>
+<title>iagoesteevezz/toysRust</title>
+<link>https://github.com/iagoesteevezz/toysRust</link>
+<guid isPermaLink="false">iagoesteevezz/toysRust</guid>
+<description>A lightweight, drop-in replacement for Microsoft PowerToys, written in Rust: 42 Windows utilities in one tiny process.</description>
+<pubDate>Sat, 02 Jan 2027 11:39:51 GMT</pubDate>
 </item>
 <item>
 <title>zhinea/tinydroid</title>
 <link>https://github.com/zhinea/tinydroid</link>
 <guid isPermaLink="false">zhinea/tinydroid</guid>
 <description>An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser.</description>
-<pubDate>Fri, 01 Jan 2027 13:00:00 GMT</pubDate>
+<pubDate>Sat, 02 Jan 2027 11:39:50 GMT</pubDate>
 </item>
 <item>
-<title>EthicalML/awesome-production-machine-learning</title>
-<link>https://github.com/EthicalML/awesome-production-machine-learning</link>
-<guid isPermaLink="false">EthicalML/awesome-production-machine-learning</guid>
-<description>A curated list of awesome open source libraries to deploy, monitor, version and scale your machine learning</description>
-<pubDate>Fri, 01 Jan 2027 12:59:48 GMT</pubDate>
+<title>stencil-hq/tern</title>
+<link>https://github.com/stencil-hq/tern</link>
+<guid isPermaLink="false">stencil-hq/tern</guid>
+<description>⌥ Terminal with the workspace wired in. Built by Stencil Labs.</description>
+<pubDate>Sat, 02 Jan 2027 11:39:50 GMT</pubDate>
 </item>
 <item>
-<title>CleverRaven/Cataclysm-DDA</title>
-<link>https://github.com/CleverRaven/Cataclysm-DDA</link>
-<guid isPermaLink="false">CleverRaven/Cataclysm-DDA</guid>
-<description>Cataclysm - Dark Days Ahead. A turn-based survival game set in a post-apocalyptic world.</description>
-<pubDate>Fri, 01 Jan 2027 12:59:47 GMT</pubDate>
+<title>ZotynPvtLtd/zotyn-web</title>
+<link>https://github.com/ZotynPvtLtd/zotyn-web</link>
+<guid isPermaLink="false">ZotynPvtLtd/zotyn-web</guid>
+<description>Website of Zotyn Private Limited</description>
+<pubDate>Sat, 02 Jan 2027 11:39:49 GMT</pubDate>
 </item>
 <item>
-<title>odysseus-dev/odysseus</title>
-<link>https://github.com/odysseus-dev/odysseus</link>
-<guid isPermaLink="false">odysseus-dev/odysseus</guid>
-<description>Self-hosted AI workspace. </description>
-<pubDate>Fri, 01 Jan 2027 12:59:46 GMT</pubDate>
+<title>glincker/levelrail</title>
+<link>https://github.com/glincker/levelrail</link>
+<guid isPermaLink="false">glincker/levelrail</guid>
+<description>Open source self-hosted PaaS: a Vercel, Heroku and Coolify alternative for your own servers. git push deploys, previews, rollbacks, free HTTPS, databases, backups and a built-in MCP server. About 288 MiB RAM at idle.</description>
+<pubDate>Sat, 02 Jan 2027 11:39:45 GMT</pubDate>
 </item>
 <item>
-<title>monicahq/monica</title>
-<link>https://github.com/monicahq/monica</link>
-<guid isPermaLink="false">monicahq/monica</guid>
-<description>Personal CRM and backend for your agents. Remember everything about your friends, family and business relationships.</description>
-<pubDate>Fri, 01 Jan 2027 12:59:46 GMT</pubDate>
+<title>888slln/SwiftPad</title>
+<link>https://github.com/888slln/SwiftPad</link>
+<guid isPermaLink="false">888slln/SwiftPad</guid>
+<description>Fast Notepad++ alternative for Windows, made in Rust. Runs many Notepad++ plugins, opens in about 30 ms and handles very large files.</description>
+<pubDate>Sat, 02 Jan 2027 11:39:35 GMT</pubDate>
 </item>
 <item>
-<title>fancydirty/mediary-scout</title>
-<link>https://github.com/fancydirty/mediary-scout</link>
-<guid isPermaLink="false">fancydirty/mediary-scout</guid>
-<description>巡影 Mediary 2.0 · AI Agent 自动收片追更换源 + 四端原画直连的私人网盘影院（Mac/Win 原生 mpv · Android · TV · 内置零扫库虚拟 Emby）| AI-agent-automated direct-play cloud drive cinema (115 / 夸克 / UC / 光鸭 / 123 / 天翼)</description>
-<pubDate>Fri, 01 Jan 2027 12:59:46 GMT</pubDate>
+<title>Gentleman-Programming/gentle-shell-gpui</title>
+<link>https://github.com/Gentleman-Programming/gentle-shell-gpui</link>
+<guid isPermaLink="false">Gentleman-Programming/gentle-shell-gpui</guid>
+<description>Gentle Shell desktop app: a native Rust + GPUI workspace for AI coding agents, with tiling panes, terminals, Git, generative UI and an in-app browser. macOS, Windows and Linux. Powered by Gentle AI and Organic Driven Development (ODD).</description>
+<pubDate>Sat, 02 Jan 2027 11:39:28 GMT</pubDate>
 </item>
 <item>
-<title>denbogos/danyavpn</title>
-<link>https://github.com/denbogos/danyavpn</link>
-<guid isPermaLink="false">denbogos/danyavpn</guid>
-<description>DanyaVPN — нативный клиент для Windows и Android на базе Xray-core. Профили, подписки и раздельная маршрутизация</description>
-<pubDate>Fri, 01 Jan 2027 12:59:46 GMT</pubDate>
+<title>dota2modmanager/dota2-mod-manager</title>
+<link>https://github.com/dota2modmanager/dota2-mod-manager</link>
+<guid isPermaLink="false">dota2modmanager/dota2-mod-manager</guid>
+<description>The modding platform for Dota 2: custom skins and 2700+ mods in one click, a Workshop to make your own, uploads to the catalog, author profiles, community presets, likes and follows. Windows, Linux and macOS. Free and open source. hello@dota2modmanager.com</description>
+<pubDate>Sat, 02 Jan 2027 11:39:27 GMT</pubDate>
 </item>
 <item>
-<title>MatonPall/planeurgh-web</title>
-<link>https://github.com/MatonPall/planeurgh-web</link>
-<guid isPermaLink="false">MatonPall/planeurgh-web</guid>
-<description>PLANEURGH Web ? browser port of the PLANEURGH personal assistant: React PWA, web bridge, Node.js AI proxy, Web Push scheduler, and Laptop Operator.</description>
-<pubDate>Fri, 01 Jan 2027 12:59:45 GMT</pubDate>
+<title>ccch1mneyyy/dsh-Go</title>
+<link>https://github.com/ccch1mneyyy/dsh-Go</link>
+<guid isPermaLink="false">ccch1mneyyy/dsh-Go</guid>
+<description>dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。</description>
+<pubDate>Sat, 02 Jan 2027 11:39:26 GMT</pubDate>
 </item>
 <item>
-<title>mrdoob/three.js</title>
-<link>https://github.com/mrdoob/three.js</link>
-<guid isPermaLink="false">mrdoob/three.js</guid>
-<description>JavaScript 3D Library.</description>
-<pubDate>Fri, 01 Jan 2027 12:59:41 GMT</pubDate>
+<title>chayanforyou/OpenScanner</title>
+<link>https://github.com/chayanforyou/OpenScanner</link>
+<guid isPermaLink="false">chayanforyou/OpenScanner</guid>
+<description>A free, open source alternative to paid scanner apps. Scan, clean up, edit and share documents on Android and iOS, fully offline. No account, no ads.</description>
+<pubDate>Sat, 02 Jan 2027 11:39:19 GMT</pubDate>
 </item>
 <item>
-<title>ruvnet/RuView</title>
-<link>https://github.com/ruvnet/RuView</link>
-<guid isPermaLink="false">ruvnet/RuView</guid>
-<description>π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.</description>
-<pubDate>Fri, 01 Jan 2027 12:59:39 GMT</pubDate>
+<title>soxoj/maigret</title>
+<link>https://github.com/soxoj/maigret</link>
+<guid isPermaLink="false">soxoj/maigret</guid>
+<description>🕵️‍♂️ Collect a dossier on a person by username from 30K websites</description>
+<pubDate>Sat, 02 Jan 2027 11:39:14 GMT</pubDate>
 </item>
 <item>
-<title>7shdcd77cb-ship-it/awesome-free-ai-apis</title>
-<link>https://github.com/7shdcd77cb-ship-it/awesome-free-ai-apis</link>
-<guid isPermaLink="false">7shdcd77cb-ship-it/awesome-free-ai-apis</guid>
-<description>3,992+ live truth-audited free AI, Photo/Video Gen, Parsing/SERP, AI Coworkers, Sandboxes, Dev Tools &amp; Grants across 9 departments with daily auto-validator — by @AlStack</description>
-<pubDate>Fri, 01 Jan 2027 12:59:39 GMT</pubDate>
+<title>heygen-com/hyperframes</title>
+<link>https://github.com/heygen-com/hyperframes</link>
+<guid isPermaLink="false">heygen-com/hyperframes</guid>
+<description>Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames Studio app. Write HTML, render MP4. By HeyGen.</description>
+<pubDate>Sat, 02 Jan 2027 11:39:11 GMT</pubDate>
 </item>
 <item>
 <title>tiann/iDroid</title>
 <link>https://github.com/tiann/iDroid</link>
 <guid isPermaLink="false">tiann/iDroid</guid>
 <description>Run unmodified iOS natively on Android, in an ordinary app. Also iPadOS, macOS, watchOS and tvOS. No root, no emulation.</description>
-<pubDate>Fri, 01 Jan 2027 12:59:37 GMT</pubDate>
+<pubDate>Sat, 02 Jan 2027 11:39:09 GMT</pubDate>
 </item>
 <item>
-<title>pbakaus/impeccable</title>
-<link>https://github.com/pbakaus/impeccable</link>
-<guid isPermaLink="false">pbakaus/impeccable</guid>
-<description>The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.</description>
-<pubDate>Fri, 01 Jan 2027 12:59:36 GMT</pubDate>
+<title>Nessuno6/drivebeam</title>
+<link>https://github.com/Nessuno6/drivebeam</link>
+<guid isPermaLink="false">Nessuno6/drivebeam</guid>
+<description>Open-source Android-to-CarPlay sender with Samsung One UI car launcher, live embedded map, swappable split screen, full car audio, and beta auto-updates</description>
+<pubDate>Sat, 02 Jan 2027 11:38:58 GMT</pubDate>
 </item>
 <item>
-<title>mattpocock/cookout</title>
-<link>https://github.com/mattpocock/cookout</link>
-<guid isPermaLink="false">mattpocock/cookout</guid>
-<description>No repository description provided.</description>
-<pubDate>Fri, 01 Jan 2027 12:59:30 GMT</pubDate>
+<title>dkaraush/tinyasr</title>
+<link>https://github.com/dkaraush/tinyasr</link>
+<guid isPermaLink="false">dkaraush/tinyasr</guid>
+<description>Lightweight speech recognition library and collection of quantized INT4 models bringing competitive, multilingual ASR accuracy at a tiny download size (~30–38 MiB per model) for 75 languages to every device — mobile, desktop, and browser (WebAssembly).</description>
+<pubDate>Sat, 02 Jan 2027 11:38:56 GMT</pubDate>
 </item>
 <item>
-<title>yassinsolim/caldera</title>
-<link>https://github.com/yassinsolim/caldera</link>
-<guid isPermaLink="false">yassinsolim/caldera</guid>
-<description>High-performance local LLM inference engine for AMD Radeon (RDNA 2 / RDNA 3 / RDNA 3.5 / RDNA 4) via native HIP/ROCm, ported from Basalt</description>
-<pubDate>Fri, 01 Jan 2027 12:59:30 GMT</pubDate>
+<title>enzoreael/freeside</title>
+<link>https://github.com/enzoreael/freeside</link>
+<guid isPermaLink="false">enzoreael/freeside</guid>
+<description>On-device IPA signer and installer for iPhone, powered by lara-f2 / lara-nonce</description>
+<pubDate>Sat, 02 Jan 2027 11:38:55 GMT</pubDate>
+</item>
+<item>
+<title>storytold/lightcraft</title>
+<link>https://github.com/storytold/lightcraft</link>
+<guid isPermaLink="false">storytold/lightcraft</guid>
+<description>LightCraft: An open-source non-destructive photo editor written from scratch in pure Rust</description>
+<pubDate>Sat, 02 Jan 2027 11:38:53 GMT</pubDate>
 </item>
 <item>
 <title>everettjf/PocketNT</title>
 <link>https://github.com/everettjf/PocketNT</link>
 <guid isPermaLink="false">everettjf/PocketNT</guid>
 <description>Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit x86 with Windows' own translator. A user-mode NT kernel.</description>
-<pubDate>Fri, 01 Jan 2027 12:59:28 GMT</pubDate>
+<pubDate>Sat, 02 Jan 2027 11:38:53 GMT</pubDate>
 </item>
 <item>
-<title>BasedHardware/omi</title>
-<link>https://github.com/BasedHardware/omi</link>
-<guid isPermaLink="false">BasedHardware/omi</guid>
-<description>AI that sees your screen, listens to your conversations and tells you what to do</description>
-<pubDate>Fri, 01 Jan 2027 12:59:25 GMT</pubDate>
+<title>anomalyco/isocast</title>
+<link>https://github.com/anomalyco/isocast</link>
+<guid isPermaLink="false">anomalyco/isocast</guid>
+<description>Free, open-source OBS alternative for Mac, Linux and Windows (preview): scenes and sources, every source recorded as its own file (ISO), about half OBS's CPU on Mac, CLI and MCP control. Rust.</description>
+<pubDate>Sat, 02 Jan 2027 11:38:51 GMT</pubDate>
 </item>
 <item>
-<title>FortoGraphy/prism-download-manager</title>
-<link>https://github.com/FortoGraphy/prism-download-manager</link>
-<guid isPermaLink="false">FortoGraphy/prism-download-manager</guid>
-<description>Free, open-source IDM alternative for Windows, macOS and Linux, now also for Android and iPhone (beta) — up to 32 connections, browser integration, video &amp; MP3 downloads, torrents, crash-safe resume.</description>
-<pubDate>Fri, 01 Jan 2027 12:59:23 GMT</pubDate>
+<title>Nano-Collective/nanocoder</title>
+<link>https://github.com/Nano-Collective/nanocoder</link>
+<guid isPermaLink="false">Nano-Collective/nanocoder</guid>
+<description>An open coding agent for your terminal, built by a community collective rather than a company. Bring your own model, keep your code on your machine, and owe nothing to anyone.</description>
+<pubDate>Sat, 02 Jan 2027 11:38:45 GMT</pubDate>
+</item>
+<item>
+<title>margbug01/MyDouyin</title>
+<link>https://github.com/margbug01/MyDouyin</link>
+<guid isPermaLink="false">margbug01/MyDouyin</guid>
+<description>开源原生抖音桌面客户端 &amp; 红果短剧电脑版（macOS / Windows）｜Go + MyGo 非 Electron、免安卓模拟器，支持引力场、原生硬解不写盘、流式解密与弹幕评论 · Native Douyin &amp; Hongguo Short Drama desktop client</description>
+<pubDate>Sat, 02 Jan 2027 11:38:44 GMT</pubDate>
+</item>
+<item>
+<title>MorpheApp/morphe-manager</title>
+<link>https://github.com/MorpheApp/morphe-manager</link>
+<guid isPermaLink="false">MorpheApp/morphe-manager</guid>
+<description>Morphe app patcher for Android</description>
+<pubDate>Sat, 02 Jan 2027 11:38:42 GMT</pubDate>
+</item>
+<item>
+<title>mastra-ai/mastra</title>
+<link>https://github.com/mastra-ai/mastra</link>
+<guid isPermaLink="false">mastra-ai/mastra</guid>
+<description>Mastra is the modern TypeScript framework for AI-powered applications and agents.</description>
+<pubDate>Sat, 02 Jan 2027 11:38:40 GMT</pubDate>
+</item>
+<item>
+<title>windmill-labs/windmill</title>
+<link>https://github.com/windmill-labs/windmill</link>
+<guid isPermaLink="false">windmill-labs/windmill</guid>
+<description>Code-first platform for workflows, apps and AI agents, on the fastest self-hostable orchestrator (benchmarked against Airflow, Prefect and Temporal). Business teams build with AI, engineers control what ships. Open-source alternative to Lovable, Retool and n8n.</description>
+<pubDate>Sat, 02 Jan 2027 11:38:36 GMT</pubDate>
+</item>
+<item>
+<title>agegr/pi-web</title>
+<link>https://github.com/agegr/pi-web</link>
+<guid isPermaLink="false">agegr/pi-web</guid>
+<description>Web UI for the pi coding agent</description>
+<pubDate>Sat, 02 Jan 2027 11:38:36 GMT</pubDate>
+</item>
+<item>
+<title>GeneralZyonix/morphe-download-helper</title>
+<link>https://github.com/GeneralZyonix/morphe-download-helper</link>
+<guid isPermaLink="false">GeneralZyonix/morphe-download-helper</guid>
+<description>Unofficial APK download helper for Morphe Manager, plus a Windows/macOS/Linux desktop variant for Morphe Desktop 2.9.0+. Vibe-coded with AI assistance, then reviewed and tested. APKMirror, APKPure, Uptodown, F-Droid and Aptoide fallbacks</description>
+<pubDate>Sat, 02 Jan 2027 11:38:31 GMT</pubDate>
+</item>
+<item>
+<title>garrytan/gbrain</title>
+<link>https://github.com/garrytan/gbrain</link>
+<guid isPermaLink="false">garrytan/gbrain</guid>
+<description>Garry's Opinionated OpenClaw/Hermes Agent Brain</description>
+<pubDate>Sat, 02 Jan 2027 11:38:29 GMT</pubDate>
+</item>
+<item>
+<title>monicahq/monica</title>
+<link>https://github.com/monicahq/monica</link>
+<guid isPermaLink="false">monicahq/monica</guid>
+<description>Personal CRM and backend for your agents. Remember everything about your friends, family and business relationships.</description>
+<pubDate>Sat, 02 Jan 2027 11:38:27 GMT</pubDate>
+</item>
+<item>
+<title>Thysrael/Horizon</title>
+<link>https://github.com/Thysrael/Horizon</link>
+<guid isPermaLink="false">Thysrael/Horizon</guid>
+<description>📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达</description>
+<pubDate>Sat, 02 Jan 2027 11:38:27 GMT</pubDate>
+</item>
+<item>
+<title>gelenmedya/rustyfiles</title>
+<link>https://github.com/gelenmedya/rustyfiles</link>
+<guid isPermaLink="false">gelenmedya/rustyfiles</guid>
+<description>A fast file manager for Windows and macOS that never freezes: tabs, dual panes, archives as folders, Quick Look-style previews. A File Explorer and Finder alternative written in Rust.</description>
+<pubDate>Sat, 02 Jan 2027 11:38:25 GMT</pubDate>
+</item>
+<item>
+<title>anomalyco/blood</title>
+<link>https://github.com/anomalyco/blood</link>
+<guid isPermaLink="false">anomalyco/blood</guid>
+<description>A stupidly fast language for building anything.</description>
+<pubDate>Sat, 02 Jan 2027 11:38:24 GMT</pubDate>
+</item>
+<item>
+<title>KenanSalar/Tunebirch</title>
+<link>https://github.com/KenanSalar/Tunebirch</link>
+<guid isPermaLink="false">KenanSalar/Tunebirch</guid>
+<description>Tunebirch is a fast, lightweight cross-platform desktop music player build in rust and slint</description>
+<pubDate>Sat, 02 Jan 2027 11:38:23 GMT</pubDate>
+</item>
+<item>
+<title>stablyai/orca</title>
+<link>https://github.com/stablyai/orca</link>
+<guid isPermaLink="false">stablyai/orca</guid>
+<description>Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.</description>
+<pubDate>Sat, 02 Jan 2027 11:38:21 GMT</pubDate>
+</item>
+<item>
+<title>superplanehq/superplane</title>
+<link>https://github.com/superplanehq/superplane</link>
+<guid isPermaLink="false">superplanehq/superplane</guid>
+<description>Open source workflow engine for building your software factory.</description>
+<pubDate>Sat, 02 Jan 2027 11:38:21 GMT</pubDate>
+</item>
+<item>
+<title>yujian0815/fnmedia-ext</title>
+<link>https://github.com/yujian0815/fnmedia-ext</link>
+<guid isPermaLink="false">yujian0815/fnmedia-ext</guid>
+<description>飞牛影视在线扩展 2.0：原生搜索 AI 找片、懂片帝内置引擎、豆瓣/海量媒体库、TVBox 多引擎订阅解析、小雅/网盘、二级线路墙与实时播放诊断（fnOS FPK）</description>
+<pubDate>Sat, 02 Jan 2027 11:38:20 GMT</pubDate>
+</item>
+<item>
+<title>FCGLITCHES/vlc-redesigned</title>
+<link>https://github.com/FCGLITCHES/vlc-redesigned</link>
+<guid isPermaLink="false">FCGLITCHES/vlc-redesigned</guid>
+<description>VLC redesigned for Windows, Mac, Linux, Android and Android TV: live TV, subtitles that fit you, lyrics, dark and light themes, and a layout you can rearrange. Unofficial.</description>
+<pubDate>Sat, 02 Jan 2027 11:38:17 GMT</pubDate>
+</item>
+<item>
+<title>codepawl/marrow</title>
+<link>https://github.com/codepawl/marrow</link>
+<guid isPermaLink="false">codepawl/marrow</guid>
+<description>ML training and inference framework in Blood</description>
+<pubDate>Sat, 02 Jan 2027 11:38:17 GMT</pubDate>
 </item>
 </channel></rss>
